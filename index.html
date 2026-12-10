@@ -2,2491 +2,1747 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
-  <title>luckychawlla — Class 12 Business Studies</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Firebase v10.12.0 Compatibility SDKs -->
-  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class XII-B | CBSE Board (Session 2026–27)</title>
+  <meta name="description" content="Official academic portal for Class XII-B, CBSE Board, Session 2026–27. Access notices, timetable, study material, Business Studies Chapter 4 revision hub, and class directory." />
 
   <style>
-    /* =========================================================================
-       EASY COLOUR CUSTOMIZATION (Edit any hex colour below to restyle the app)
-       ========================================================================= */
+    /* ==========================================================================
+       CLASS XII-B CBSE PORTAL - ALL-IN-ONE STYLESHEET
+       Palette: Deep Navy (#0f2544), Crisp White (#ffffff), Gold/Amber (#d97706)
+       ========================================================================== */
     :root {
-      /* Main page background colour (clean bright off-white) */
-      --bg-page: #F5F9F7;
-      /* Card & modal background colour (pure crisp white) */
-      --bg-card: #FFFFFF;
-      /* Soft mint tint used for subtle banners, badges, and highlights */
-      --bg-mint-soft: #E6F4EE;
-      /* Slightly deeper mint tint for hover states and active chips */
-      --bg-mint-hover: #D2EBE0;
+      --navy-900: #0a1930;
+      --navy-800: #0f2544;
+      --navy-700: #1a3a66;
+      --gold-600: #b45309;
+      --gold-500: #d97706;
+      --gold-400: #f59e0b;
+      --gold-100: #fef3c7;
 
-      /* Primary brand colour: Deep Emerald Green (buttons, active tabs, headers) */
-      --primary-emerald: #0D6E4E;
-      /* Darker emerald shade when pressing buttons */
-      --primary-emerald-dark: #09523A;
-      /* Accent emerald for icons, borders, and progress bars */
-      --accent-mint: #10B981;
+      --white: #ffffff;
+      --bg-light: #f8fafc;
+      --border: #e2e8f0;
+      --text-main: #1e293b;
+      --text-muted: #475569;
 
-      /* Main dark ink colour for headings and important text */
-      --text-main: #102A22;
-      /* Muted slate-green text for subtitles and descriptions */
-      --text-muted: #4E6B61;
-      /* Light subtle border colour around cards and inputs */
-      --border-light: #D7E6DF;
+      --urgent-bg: #fee2e2;
+      --urgent-text: #991b1b;
+      --info-bg: #e0f2fe;
+      --info-text: #075985;
+      --success-bg: #dcfce7;
+      --success-border: #16a34a;
+      --success-text: #14532d;
 
-      /* Chat bubble colours */
-      --chat-sent-bg: #0D6E4E;
-      --chat-sent-text: #FFFFFF;
-      --chat-received-bg: #EAF3EF;
-      --chat-received-text: #102A22;
-
-      /* Alert & status colours */
-      --badge-warning-bg: #FEF3C7;
-      --badge-warning-text: #92400E;
-      --danger-red: #DC2626;
-      --danger-red-bg: #FEE2E2;
-
-      /* Layout sizing & shadows */
-      --shadow-card: 0 4px 16px rgba(13, 110, 78, 0.06);
-      --shadow-float: 0 10px 28px rgba(16, 42, 34, 0.14);
-      --radius-lg: 18px;
+      --radius-sm: 6px;
       --radius-md: 12px;
-      --radius-sm: 8px;
-      --top-bar-height: 60px;
-      --bottom-bar-height: 66px;
+      --shadow-sm: 0 2px 6px rgba(15, 37, 68, 0.06);
+      --shadow-md: 0 8px 24px rgba(15, 37, 68, 0.1);
+      --transition: 0.2s ease;
     }
 
-    * {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      -webkit-tap-highlight-color: transparent;
     }
 
-    html, body {
-      height: 100dvh;
-      width: 100%;
-      overflow: hidden;
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-page);
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: var(--text-main);
-      line-height: 1.5;
+      background-color: var(--white);
+      line-height: 1.6;
     }
 
-    /* App Shell Layout (Safe-area aware for iOS/Android keyboards & notches) */
-    .app-shell {
-      display: flex;
-      flex-direction: column;
-      height: 100dvh;
-      max-width: 680px;
+    a {
+      color: var(--navy-700);
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+
+    a:hover {
+      color: var(--gold-600);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
       margin: 0 auto;
-      background: var(--bg-page);
-      position: relative;
-      box-shadow: 0 0 40px rgba(0,0,0,0.04);
+      padding: 0 1.25rem;
     }
 
-    /* Top Header Bar */
-    .top-bar {
-      height: calc(var(--top-bar-height) + env(safe-area-inset-top));
-      padding-top: env(safe-area-inset-top);
-      padding-left: 16px;
-      padding-right: 16px;
-      background: var(--bg-card);
-      border-bottom: 1px solid var(--border-light);
+    /* ==================== HEADER & NAVIGATION ==================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: var(--navy-800);
+      color: var(--white);
+      border-bottom: 3px solid var(--gold-500);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      flex-shrink: 0;
-      z-index: 40;
+      min-height: 70px;
+      gap: 1rem;
     }
 
-    .brand-wrap {
+    .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
-      cursor: pointer;
+      gap: 0.75rem;
+      color: var(--white);
     }
 
-    .brand-logo {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--primary-emerald), var(--accent-mint));
-      color: #fff;
-      display: flex;
+    .brand:hover {
+      color: var(--white);
+    }
+
+    .brand-badge {
+      display: inline-flex;
       align-items: center;
       justify-content: center;
+      background-color: var(--gold-500);
+      color: var(--navy-900);
       font-weight: 800;
-      font-size: 16px;
-      letter-spacing: -0.5px;
-      box-shadow: 0 3px 10px rgba(13, 110, 78, 0.22);
+      font-size: 0.85rem;
+      padding: 0.45rem 0.65rem;
+      border-radius: var(--radius-sm);
+      letter-spacing: 0.03em;
     }
 
     .brand-text {
-      font-size: 18px;
-      font-weight: 800;
-      color: var(--text-main);
-      letter-spacing: -0.3px;
-    }
-
-    .top-actions {
       display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .role-pill {
-      font-size: 11px;
-      font-weight: 700;
-      padding: 4px 9px;
-      border-radius: 20px;
-      background: var(--bg-mint-soft);
-      color: var(--primary-emerald);
-      display: none;
-    }
-
-    .role-pill.show {
-      display: inline-block;
-    }
-
-    .menu-btn {
-      background: var(--bg-mint-soft);
-      color: var(--primary-emerald);
-      border: 1px solid var(--border-light);
-      height: 38px;
-      padding: 0 12px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 13px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      cursor: pointer;
-      transition: transform 0.14s ease, background 0.15s ease;
-    }
-
-    .menu-btn:active {
-      transform: scale(0.95);
-      background: var(--bg-mint-hover);
-    }
-
-    /* Top-Right Dropdown Menu */
-    .dropdown-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(16, 42, 34, 0.28);
-      z-index: 60;
-      display: none;
-      backdrop-filter: blur(2px);
-    }
-
-    .dropdown-backdrop.open {
-      display: block;
-    }
-
-    .top-menu-drawer {
-      position: absolute;
-      top: calc(var(--top-bar-height) + env(safe-area-inset-top) + 6px);
-      right: 14px;
-      width: 240px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-float);
-      padding: 8px;
-      z-index: 70;
-      display: none;
       flex-direction: column;
-      gap: 4px;
-      animation: popDown 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+      line-height: 1.2;
     }
 
-    .top-menu-drawer.open {
-      display: flex;
+    .brand-title {
+      font-size: 1.05rem;
+      font-weight: 700;
     }
 
-    @keyframes popDown {
-      from { opacity: 0; transform: translateY(-8px) scale(0.96); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
+    .brand-subtitle {
+      font-size: 0.78rem;
+      color: #cbd5e1;
     }
 
-    .menu-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 11px 12px;
-      border-radius: var(--radius-md);
-      border: none;
-      background: transparent;
-      color: var(--text-main);
-      font-family: inherit;
-      font-size: 14px;
-      font-weight: 600;
-      text-align: left;
-      cursor: pointer;
-      transition: background 0.15s ease;
-    }
-
-    .menu-item:hover, .menu-item:active {
-      background: var(--bg-mint-soft);
-      color: var(--primary-emerald);
-    }
-
-    .menu-item-icon {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      background: var(--bg-mint-soft);
-      color: var(--primary-emerald);
-      display: flex;
+    .nav-toggle {
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 15px;
-      flex-shrink: 0;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: var(--radius-sm);
+      width: 42px;
+      height: 42px;
+      cursor: pointer;
     }
 
-    /* Main Scrollable Content Area */
-    .main-viewport {
-      flex: 1;
-      overflow-y: auto;
-      overflow-x: hidden;
-      padding: 16px 16px calc(var(--bottom-bar-height) + env(safe-area-inset-bottom) + 20px);
-      scroll-behavior: smooth;
+    .hamburger,
+    .hamburger::before,
+    .hamburger::after {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background-color: var(--white);
+      position: relative;
+      transition: transform var(--transition);
     }
 
-    .view-section {
+    .hamburger::before,
+    .hamburger::after {
+      content: "";
+      position: absolute;
+      left: 0;
+    }
+
+    .hamburger::before {
+      top: -6px;
+    }
+
+    .hamburger::after {
+      top: 6px;
+    }
+
+    .primary-nav {
       display: none;
-      animation: fadeSlide 0.2s ease;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background-color: var(--navy-900);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 1rem 1.25rem;
     }
 
-    .view-section.active {
+    .primary-nav.is-open {
       display: block;
     }
 
-    @keyframes fadeSlide {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
+    .primary-nav ul {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
     }
 
-    /* Hero Banner */
-    .hero-card {
-      background: linear-gradient(135deg, var(--primary-emerald) 0%, #148A63 100%);
-      color: #FFFFFF;
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      box-shadow: 0 8px 24px rgba(13, 110, 78, 0.2);
-      margin-bottom: 16px;
+    .primary-nav a {
+      display: block;
+      color: #e2e8f0;
+      font-weight: 500;
+      font-size: 0.92rem;
+      padding: 0.35rem 0;
+    }
+
+    .primary-nav a:hover {
+      color: var(--gold-400);
+    }
+
+    /* ==================== HERO BANNER ==================== */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-700) 100%);
+      color: var(--white);
+      padding: 4.25rem 0 4.5rem;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 780px;
+    }
+
+    .session-pill {
+      display: inline-block;
+      background-color: rgba(245, 158, 11, 0.16);
+      color: var(--gold-400);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 1.15rem;
+    }
+
+    .hero h1 {
+      font-size: 2.15rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-motto {
+      font-size: 1.05rem;
+      color: #e2e8f0;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.78rem 1.5rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: transform var(--transition), background-color var(--transition), border-color var(--transition);
+      width: 100%;
+      max-width: 260px;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-gold {
+      background-color: var(--gold-500);
+      color: var(--navy-900);
+    }
+
+    .btn-gold:hover {
+      background-color: var(--gold-400);
+      color: var(--navy-900);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.55);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--gold-400);
+      color: var(--gold-400);
+    }
+
+    /* ==================== GENERAL SECTIONS ==================== */
+    .section {
+      padding: 3.75rem 0;
+    }
+
+    .section-alt {
+      background-color: var(--bg-light);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .section-header h2 {
+      font-size: 1.65rem;
+      color: var(--navy-800);
       position: relative;
-      overflow: hidden;
+      display: inline-block;
+      margin-bottom: 0.35rem;
     }
 
-    .hero-card::after {
+    .section-header h2::after {
+      content: "";
+      display: block;
+      width: 48px;
+      height: 3px;
+      background-color: var(--gold-500);
+      margin-top: 0.35rem;
+      border-radius: 2px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .subsection-title {
+      font-size: 1.15rem;
+      color: var(--navy-800);
+      margin: 1.75rem 0 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mt-sm {
+      margin-top: 0.75rem;
+    }
+
+    /* ==================== NOTICE BOARD ==================== */
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-btn {
+      padding: 0.45rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background-color: var(--white);
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--navy-700);
+      color: var(--navy-800);
+    }
+
+    .filter-btn.active {
+      background-color: var(--navy-800);
+      color: var(--white);
+      border-color: var(--navy-800);
+    }
+
+    .notices-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+    }
+
+    .notice-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy-700);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .notice-card.priority-urgent {
+      border-left-color: #dc2626;
+    }
+
+    .notice-card.priority-important {
+      border-left-color: var(--gold-500);
+    }
+
+    .notice-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .date-badge {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+      color: var(--navy-800);
+      padding: 0.22rem 0.6rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+
+    .category-tag {
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--info-text);
+      background-color: var(--info-bg);
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .priority-tag {
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-sm);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .priority-tag.urgent {
+      background-color: var(--urgent-bg);
+      color: var(--urgent-text);
+    }
+
+    .priority-tag.important {
+      background-color: var(--gold-100);
+      color: var(--gold-600);
+    }
+
+    .notice-card h3 {
+      font-size: 1.05rem;
+      color: var(--navy-800);
+    }
+
+    .notice-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* ==================== WEEKLY TIMETABLE ==================== */
+    .timetable-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .stream-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 3px;
+    }
+
+    .stream-tab {
+      background: transparent;
+      border: none;
+      padding: 0.45rem 1rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .stream-tab.active {
+      background-color: var(--navy-800);
+      color: var(--white);
+    }
+
+    .today-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--navy-800);
+      user-select: none;
+    }
+
+    .today-toggle input {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .toggle-track {
+      position: relative;
+      width: 42px;
+      height: 24px;
+      background-color: #cbd5e1;
+      border-radius: 999px;
+      transition: background-color var(--transition);
+    }
+
+    .toggle-track::after {
       content: "";
       position: absolute;
-      right: -24px;
-      bottom: -28px;
-      width: 120px;
-      height: 120px;
+      top: 3px;
+      left: 3px;
+      width: 18px;
+      height: 18px;
+      background-color: var(--white);
       border-radius: 50%;
-      background: rgba(255, 255, 255, 0.09);
-      pointer-events: none;
+      transition: transform var(--transition);
     }
 
-    .hero-badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.18);
-      padding: 4px 10px;
-      border-radius: 20px;
-      font-size: 11px;
+    .today-toggle input:checked + .toggle-track {
+      background-color: var(--gold-500);
+    }
+
+    .today-toggle input:checked + .toggle-track::after {
+      transform: translateX(18px);
+    }
+
+    .today-status {
+      font-size: 0.88rem;
+      color: var(--navy-700);
+      font-weight: 500;
+      margin-bottom: 0.85rem;
+      min-height: 1.3rem;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .timetable {
+      width: 100%;
+      min-width: 780px;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    .timetable th,
+    .timetable td {
+      padding: 0.85rem 0.75rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .timetable thead th {
+      background-color: var(--navy-800);
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    .timetable thead small {
+      font-weight: 400;
+      color: #cbd5e1;
+      font-size: 0.74rem;
+    }
+
+    .timetable tbody td:first-child {
       font-weight: 700;
-      letter-spacing: 0.4px;
-      text-transform: uppercase;
-      margin-bottom: 8px;
+      color: var(--navy-800);
+      text-align: left;
+      padding-left: 1rem;
+      white-space: nowrap;
     }
 
-    .hero-title {
-      font-size: 24px;
-      font-weight: 800;
-      letter-spacing: -0.4px;
-      margin-bottom: 4px;
+    .timetable .break-col {
+      background-color: #f1f5f9;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.8rem;
     }
 
-    .hero-tagline {
-      font-size: 14px;
-      opacity: 0.92;
+    .timetable thead .break-col {
+      background-color: var(--navy-900);
+      color: var(--gold-400);
+    }
+
+    .timetable tbody tr.today-row {
+      background-color: var(--gold-100);
+      outline: 2px solid var(--gold-500);
+      outline-offset: -2px;
+    }
+
+    .timetable tbody tr.today-row td:first-child::after {
+      content: "TODAY";
+      display: inline-block;
+      margin-left: 0.45rem;
+      font-size: 0.65rem;
+      background-color: var(--gold-500);
+      color: var(--navy-900);
+      padding: 0.12rem 0.4rem;
+      border-radius: 4px;
+      vertical-align: middle;
+    }
+
+    /* ==================== CBSE STUDY HUB ==================== */
+    .study-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .subject-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy-800);
+      border-radius: var(--radius-md);
+      padding: 1.35rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .subject-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-top-color: var(--gold-500);
+    }
+
+    .subject-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .subject-header h3 {
+      font-size: 1.1rem;
+      color: var(--navy-800);
+    }
+
+    .code-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+      color: var(--navy-700);
+      padding: 0.18rem 0.5rem;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+    }
+
+    .subject-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      flex-grow: 1;
+    }
+
+    .resource-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .resource-links a {
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .resource-links a::before {
+      content: "\2192";
+      color: var(--gold-500);
+    }
+
+    /* ==================== BUSINESS STUDIES CH-4 HUB ==================== */
+    .ch4-panel[hidden] {
+      display: none;
+    }
+
+    .notes-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+    }
+
+    .note-box,
+    .mcq-card,
+    .pyq-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .note-box {
+      border-top: 4px solid var(--gold-500);
+    }
+
+    .note-box h3 {
+      color: var(--navy-800);
+      font-size: 1.05rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .note-box p,
+    .note-list li,
+    .note-ordered li {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .note-list,
+    .note-ordered {
+      margin-top: 0.55rem;
+      padding-left: 1.25rem;
+    }
+
+    .note-list {
+      list-style: disc;
+    }
+
+    .note-ordered {
+      list-style: decimal;
+    }
+
+    .note-list li,
+    .note-ordered li {
+      margin-bottom: 0.4rem;
+    }
+
+    .quiz-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+      gap: 0.75rem;
+    }
+
+    .mcq-list,
+    .pyq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .mcq-q {
+      font-weight: 700;
+      color: var(--navy-800);
+      margin-bottom: 0.75rem;
+      font-size: 0.95rem;
+    }
+
+    .mcq-options {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+    }
+
+    .mcq-opt-btn {
+      text-align: left;
+      padding: 0.65rem 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg-light);
+      color: var(--text-main);
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .mcq-opt-btn:hover:not(:disabled) {
+      border-color: var(--navy-700);
+      background: var(--white);
+    }
+
+    .mcq-opt-btn:disabled {
+      cursor: default;
+    }
+
+    .mcq-opt-btn.correct {
+      background-color: var(--success-bg);
+      border-color: var(--success-border);
+      color: var(--success-text);
+      font-weight: 600;
+    }
+
+    .mcq-opt-btn.wrong {
+      background-color: var(--urgent-bg);
+      border-color: #dc2626;
+      color: var(--urgent-text);
+    }
+
+    .mcq-feedback {
+      margin-top: 0.7rem;
+      font-size: 0.86rem;
+      color: var(--navy-700);
       font-weight: 500;
     }
 
-    /* 2 Main Quick-Action Cards */
-    .section-label {
-      font-size: 13px;
+    .pyq-filters {
+      margin-bottom: 1.15rem;
+    }
+
+    .pyq-card {
+      border-left: 4px solid var(--navy-800);
+    }
+
+    .pyq-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.6rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .pyq-question {
+      font-weight: 600;
+      color: var(--navy-800);
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .pyq-answer {
+      margin-top: 0.8rem;
+      padding: 0.9rem;
+      background-color: var(--bg-light);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--text-main);
+      line-height: 1.65;
+    }
+
+    /* ==================== PHOTO GALLERY ==================== */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .gallery-card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-placeholder {
+      height: 190px;
+      background: linear-gradient(135deg, #e2e8f0, #cbd5e1);
+      color: var(--navy-800);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 1rem;
+    }
+
+    .gallery-placeholder small {
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .gallery-card figcaption {
+      padding: 0.85rem 1rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--navy-800);
+    }
+
+    /* ==================== CLASS DIRECTORY ==================== */
+    .directory-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .person-card {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.15rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .featured-card {
+      border-color: var(--gold-500);
+      background-color: #fffdf7;
+    }
+
+    .avatar {
+      flex-shrink: 0;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background-color: var(--navy-800);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-gold {
+      background-color: var(--gold-500);
+      color: var(--navy-900);
+    }
+
+    .role-tag {
+      display: inline-block;
+      font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
-      color: var(--text-muted);
-      margin: 18px 0 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      letter-spacing: 0.04em;
+      color: var(--navy-700);
+      background-color: var(--bg-light);
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      margin-bottom: 0.25rem;
     }
 
-    .quick-grid {
+    .role-gold {
+      background-color: var(--gold-100);
+      color: var(--gold-600);
+    }
+
+    .person-card h4 {
+      font-size: 1rem;
+      color: var(--navy-800);
+    }
+
+    .person-card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .contact-link {
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    /* ==================== FOOTER ==================== */
+    .site-footer {
+      background-color: var(--navy-900);
+      color: #cbd5e1;
+      padding-top: 3.25rem;
+    }
+
+    .footer-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-bottom: 16px;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      padding-bottom: 2.5rem;
     }
 
-    .action-card {
-      background: var(--bg-card);
-      border: 1.5px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      padding: 16px 14px;
-      box-shadow: var(--shadow-card);
-      cursor: pointer;
-      transition: transform 0.15s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.15s ease;
+    .footer-heading {
+      color: var(--white);
+      font-size: 1.2rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .footer-subheading {
+      color: var(--gold-400);
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-text,
+    .footer-contact p {
+      font-size: 0.9rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .footer-contact {
+      font-style: normal;
+    }
+
+    .footer-links {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      text-align: left;
+      gap: 0.5rem;
     }
 
-    .action-card:active {
-      transform: scale(0.96);
-      border-color: var(--primary-emerald);
+    .footer-links a,
+    .footer-contact a {
+      color: #e2e8f0;
+      font-size: 0.9rem;
     }
 
-    .action-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      background: var(--bg-mint-soft);
-      color: var(--primary-emerald);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 21px;
-      margin-bottom: 12px;
+    .footer-links a:hover,
+    .footer-contact a:hover {
+      color: var(--gold-400);
     }
 
-    .action-card h3 {
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--text-main);
-      margin-bottom: 4px;
-      line-height: 1.25;
+    .footer-bottom {
+      background-color: #061020;
+      padding: 1rem 0;
+      font-size: 0.84rem;
     }
 
-    .action-card p {
-      font-size: 12px;
-      color: var(--text-muted);
-      line-height: 1.35;
-    }
-
-    /* Interactive Question of the Day Spotlight Box */
-    .spotlight-card {
-      background: var(--bg-card);
-      border: 1.5px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      padding: 18px;
-      box-shadow: var(--shadow-card);
-      margin-bottom: 16px;
-    }
-
-    .spotlight-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 12px;
-    }
-
-    .spotlight-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--bg-mint-soft);
-      color: var(--primary-emerald);
-      font-size: 12px;
-      font-weight: 800;
-      padding: 5px 10px;
-      border-radius: 20px;
-    }
-
-    .next-q-btn {
-      background: transparent;
-      border: 1px solid var(--border-light);
-      color: var(--primary-emerald);
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 5px 10px;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-
-    .next-q-btn:active {
-      background: var(--bg-mint-soft);
-      transform: scale(0.96);
-    }
-
-    .qotd-chapter {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--text-muted);
-      margin-bottom: 4px;
-    }
-
-    .qotd-question {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 12px;
-    }
-
-    .qotd-options {
+    .footer-bottom-inner {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-    }
-
-    .qotd-opt {
-      width: 100%;
-      text-align: left;
-      padding: 11px 13px;
-      border-radius: var(--radius-md);
-      border: 1.5px solid var(--border-light);
-      background: var(--bg-page);
-      color: var(--text-main);
-      font-family: inherit;
-      font-size: 13.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .qotd-opt:active {
-      transform: scale(0.98);
-    }
-
-    .qotd-opt.correct {
-      background: #DCFCE7;
-      border-color: #16A34A;
-      color: #14532D;
-    }
-
-    .qotd-opt.wrong {
-      background: #FEE2E2;
-      border-color: #DC2626;
-      color: #7F1D1D;
-    }
-
-    .qotd-explanation {
-      margin-top: 12px;
-      padding: 11px 13px;
-      border-radius: var(--radius-md);
-      background: var(--bg-mint-soft);
-      color: var(--text-main);
-      font-size: 13px;
-      display: none;
-    }
-
-    .qotd-explanation.show {
-      display: block;
-    }
-
-    /* Footer */
-    .app-footer {
+      gap: 0.5rem;
+      align-items: center;
       text-align: center;
-      padding: 18px 10px 8px;
-      font-size: 12.5px;
-      color: var(--text-muted);
+    }
+
+    .back-to-top {
+      color: var(--gold-400);
       font-weight: 600;
     }
 
-    /* Sub-pages (Chapter Notes, Case Studies, Practice Quizzes, Downloads) */
-    .subpage-header {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
-    .back-btn {
-      background: var(--bg-card);
-      border: 1px solid var(--border-light);
-      color: var(--text-main);
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      font-size: 18px;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-    }
-
-    .back-btn:active {
-      transform: scale(0.93);
-    }
-
-    .subpage-title {
-      font-size: 19px;
-      font-weight: 800;
-      color: var(--text-main);
-    }
-
-    .content-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      padding: 16px;
-      margin-bottom: 12px;
-      box-shadow: var(--shadow-card);
-    }
-
-    .content-card h4 {
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--primary-emerald);
-      margin-bottom: 6px;
-    }
-
-    .content-card p {
-      font-size: 13.5px;
-      color: var(--text-muted);
-      margin-bottom: 10px;
-    }
-
-    .pill-tag {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 6px;
-      background: var(--bg-mint-soft);
-      color: var(--primary-emerald);
-      margin-bottom: 8px;
-    }
-
-    .btn-primary {
-      background: var(--primary-emerald);
-      color: #FFFFFF;
-      border: none;
-      border-radius: var(--radius-md);
-      padding: 12px 16px;
-      font-family: inherit;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: 100%;
-      transition: transform 0.14s ease, background 0.15s ease;
-    }
-
-    .btn-primary:active {
-      transform: scale(0.97);
-      background: var(--primary-emerald-dark);
-    }
-
-    .btn-secondary {
-      background: var(--bg-mint-soft);
-      color: var(--primary-emerald);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      padding: 10px 14px;
-      font-family: inherit;
-      font-size: 13.5px;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      width: 100%;
-    }
-
-    .btn-secondary:active {
-      transform: scale(0.97);
-    }
-
-    /* Case Study Reveal Box */
-    .answer-box {
-      margin-top: 10px;
-      padding: 12px;
-      border-radius: var(--radius-md);
-      background: var(--bg-mint-soft);
-      font-size: 13px;
-      color: var(--text-main);
-      display: none;
-    }
-
-    .answer-box.open {
-      display: block;
-    }
-
-    /* Fixed Bottom App Bar */
-    .bottom-bar {
-      position: fixed;
-      bottom: 0;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 100%;
-      max-width: 680px;
-      height: calc(var(--bottom-bar-height) + env(safe-area-inset-bottom));
-      padding-bottom: env(safe-area-inset-bottom);
-      background: var(--bg-card);
-      border-top: 1px solid var(--border-light);
-      display: flex;
-      justify-content: space-around;
-      align-items: center;
-      z-index: 45;
-    }
-
-    .nav-tab {
-      flex: 1;
-      height: 100%;
-      border: none;
-      background: transparent;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 3px;
-      color: var(--text-muted);
-      font-family: inherit;
-      font-size: 11.5px;
-      font-weight: 700;
-      cursor: pointer;
-      position: relative;
-      transition: color 0.15s ease, transform 0.12s ease;
-    }
-
-    .nav-tab:active {
-      transform: scale(0.92);
-    }
-
-    .nav-tab.active {
-      color: var(--primary-emerald);
-    }
-
-    .nav-tab.active .tab-icon-wrap {
-      background: var(--bg-mint-soft);
-      color: var(--primary-emerald);
-    }
-
-    .tab-icon-wrap {
-      width: 38px;
-      height: 26px;
-      border-radius: 13px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 17px;
-      transition: background 0.15s ease;
-    }
-
-    .unread-dot {
-      position: absolute;
-      top: 8px;
-      right: calc(50% - 16px);
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--danger-red);
-      border: 2px solid var(--bg-card);
-      display: none;
-    }
-
-    .unread-dot.show {
-      display: block;
-    }
-
-    /* Profile & Progress Tracker */
-    .profile-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      text-align: center;
-      box-shadow: var(--shadow-card);
-      margin-bottom: 14px;
-    }
-
-    .avatar-wrapper {
-      position: relative;
-      width: 84px;
-      height: 84px;
-      margin: 0 auto 12px;
-    }
-
-    .avatar-img {
-      width: 84px;
-      height: 84px;
-      border-radius: 50%;
-      object-fit: cover;
-      transform: none;
-      border: 3px solid var(--bg-mint-soft);
-      background: var(--bg-mint-soft);
-    }
-
-    .avatar-edit-btn {
-      position: absolute;
-      bottom: 0;
-      right: 0;
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: var(--primary-emerald);
-      color: #fff;
-      border: 2px solid #fff;
-      font-size: 13px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-    }
-
-    .form-group {
-      text-align: left;
-      margin-bottom: 12px;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text-muted);
-      margin-bottom: 5px;
-    }
-
-    .form-control {
-      width: 100%;
-      padding: 11px 12px;
-      border-radius: var(--radius-md);
-      border: 1.5px solid var(--border-light);
-      background: var(--bg-page);
-      color: var(--text-main);
-      font-family: inherit;
-      font-size: 14px;
-      font-weight: 600;
-      outline: none;
-    }
-
-    .form-control:focus {
-      border-color: var(--primary-emerald);
-      background: #fff;
-    }
-
-    /* 4 Progress Badges Grid */
-    .badges-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-top: 10px;
-    }
-
-    .tracker-badge {
-      padding: 12px;
-      border-radius: var(--radius-md);
-      border: 1.5px solid var(--border-light);
-      background: var(--bg-page);
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      text-align: left;
-    }
-
-    .tracker-badge.done {
-      background: var(--bg-mint-soft);
-      border-color: var(--accent-mint);
-    }
-
-    .badge-status-icon {
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 13px;
-      font-weight: 800;
-      flex-shrink: 0;
-      background: #E2E8F0;
-      color: #64748B;
-    }
-
-    .tracker-badge.done .badge-status-icon {
-      background: var(--primary-emerald);
-      color: #FFFFFF;
-    }
-
-    .badge-info-title {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--text-main);
-      line-height: 1.25;
-    }
-
-    .badge-info-sub {
-      font-size: 11px;
-      color: var(--text-muted);
-      font-weight: 600;
-    }
-
-    /* Chat & Teacher Admin Desk */
-    .chat-container {
-      display: flex;
-      flex-direction: column;
-      height: calc(100dvh - var(--top-bar-height) - var(--bottom-bar-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 24px);
-    }
-
-    .student-list-item {
-      background: var(--bg-card);
-      border: 1.5px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      padding: 12px 14px;
-      margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      box-shadow: var(--shadow-card);
-    }
-
-    .student-list-item.needs-reply {
-      border-color: #F59E0B;
-      background: #FFFBEB;
-    }
-
-    .student-tap-area {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-      flex: 1;
-      min-width: 0;
-      cursor: pointer;
-    }
-
-    .mini-avatar {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      object-fit: cover;
-      transform: none;
-      flex-shrink: 0;
-      border: 2px solid var(--bg-mint-soft);
-      background: var(--bg-mint-soft);
-    }
-
-    .student-meta {
-      min-width: 0;
-      flex: 1;
-    }
-
-    .student-name-row {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .student-name {
-      font-size: 14.5px;
-      font-weight: 800;
-      color: var(--text-main);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .needs-reply-pill {
-      font-size: 10px;
-      font-weight: 800;
-      padding: 2px 7px;
-      border-radius: 10px;
-      background: var(--badge-warning-bg);
-      color: var(--badge-warning-text);
-      flex-shrink: 0;
-    }
-
-    .student-preview {
-      font-size: 12px;
-      color: var(--text-muted);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      margin-top: 2px;
-    }
-
-    .audit-btn {
-      background: var(--bg-mint-soft);
-      color: var(--primary-emerald);
-      border: 1px solid var(--border-light);
-      padding: 7px 10px;
-      border-radius: 10px;
-      font-family: inherit;
-      font-size: 11.5px;
-      font-weight: 800;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-
-    .audit-btn:active {
-      transform: scale(0.94);
-    }
-
-    /* Chat Thread Box */
-    .chat-header-bar {
-      background: var(--bg-card);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      padding: 10px 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 10px;
-      flex-shrink: 0;
-    }
-
-    .messages-scroll {
-      flex: 1;
-      overflow-y: auto;
-      padding: 6px 2px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .msg-bubble {
-      max-width: 82%;
-      padding: 10px 13px;
-      border-radius: 16px;
-      font-size: 13.5px;
-      position: relative;
-      word-wrap: break-word;
-    }
-
-    .msg-bubble.sent {
-      align-self: flex-end;
-      background: var(--chat-sent-bg);
-      color: var(--chat-sent-text);
-      border-bottom-right-radius: 4px;
-    }
-
-    .msg-bubble.received {
-      align-self: flex-start;
-      background: var(--chat-received-bg);
-      color: var(--chat-received-text);
-      border-bottom-left-radius: 4px;
-    }
-
-    .msg-topic-tag {
-      display: inline-block;
-      font-size: 10.5px;
-      font-weight: 800;
-      padding: 2px 7px;
-      border-radius: 6px;
-      margin-bottom: 5px;
-      background: rgba(255,255,255,0.2);
-    }
-
-    .msg-bubble.received .msg-topic-tag {
-      background: var(--bg-card);
-      color: var(--primary-emerald);
-    }
-
-    .msg-photo {
-      max-width: 100%;
-      max-height: 210px;
-      border-radius: 10px;
-      margin-top: 6px;
-      display: block;
-      cursor: zoom-in;
-    }
-
-    .msg-footer {
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      gap: 8px;
-      margin-top: 5px;
-      font-size: 10.5px;
-      opacity: 0.78;
-    }
-
-    .msg-del-btn {
-      background: none;
-      border: none;
-      color: inherit;
-      font-size: 11px;
-      cursor: pointer;
-      opacity: 0.8;
-      padding: 0 2px;
-    }
-
-    /* Chat Composer */
-    .chat-composer {
-      background: var(--bg-card);
-      border: 1.5px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      padding: 8px 10px;
-      flex-shrink: 0;
-    }
-
-    .topic-select-row {
-      margin-bottom: 6px;
-    }
-
-    .topic-select {
-      width: 100%;
-      padding: 6px 9px;
-      border-radius: 8px;
-      border: 1px solid var(--border-light);
-      background: var(--bg-mint-soft);
-      color: var(--primary-emerald);
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 700;
-      outline: none;
-    }
-
-    .composer-input-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .attach-btn {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      border: 1px solid var(--border-light);
-      background: var(--bg-page);
-      color: var(--primary-emerald);
-      font-size: 18px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-
-    .chat-input {
-      flex: 1;
-      border: none;
-      background: var(--bg-page);
-      padding: 10px 12px;
-      border-radius: 10px;
-      font-family: inherit;
-      font-size: 14px;
-      color: var(--text-main);
-      outline: none;
-    }
-
-    .send-btn {
-      width: 40px;
-      height: 38px;
-      border-radius: 10px;
-      border: none;
-      background: var(--primary-emerald);
-      color: #FFFFFF;
-      font-size: 16px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-
-    .send-btn:active {
-      transform: scale(0.93);
-    }
-
-    .attachment-preview-bar {
-      display: none;
-      align-items: center;
-      justify-content: space-between;
-      background: var(--bg-mint-soft);
-      padding: 6px 10px;
-      border-radius: 8px;
-      margin-bottom: 6px;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--primary-emerald);
-    }
-
-    .attachment-preview-bar.show {
-      display: flex;
-    }
-
-    /* Modals (Audit Modal, Delete Confirmation, Fullscreen Lightbox) */
-    .modal-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(16, 42, 34, 0.55);
-      z-index: 100;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      backdrop-filter: blur(3px);
-    }
-
-    .modal-overlay.open {
-      display: flex;
-    }
-
-    .modal-box {
-      background: var(--bg-card);
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      width: 100%;
-      max-width: 400px;
-      box-shadow: var(--shadow-float);
-      animation: popDown 0.18s ease;
-    }
-
-    .modal-box h3 {
-      font-size: 17px;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
-
-    .modal-box p {
-      font-size: 13.5px;
-      color: var(--text-muted);
-      margin-bottom: 14px;
-    }
-
-    .audit-toggle-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 11px 12px;
-      border-radius: var(--radius-md);
-      border: 1.5px solid var(--border-light);
-      margin-bottom: 8px;
-      cursor: pointer;
-    }
-
-    .audit-toggle-row.checked {
-      background: var(--bg-mint-soft);
-      border-color: var(--accent-mint);
-    }
-
-    /* In-App Fullscreen Lightbox */
-    .lightbox-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(5, 15, 12, 0.94);
-      z-index: 120;
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-
-    .lightbox-overlay.open {
-      display: flex;
-    }
-
-    .lightbox-close {
-      position: absolute;
-      top: calc(16px + env(safe-area-inset-top));
-      right: 16px;
-      background: rgba(255,255,255,0.16);
-      color: #fff;
-      border: none;
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      font-size: 20px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .lightbox-img {
-      max-width: 100%;
-      max-height: 82dvh;
-      border-radius: 12px;
-      object-fit: contain;
-    }
-
-    /* Floating In-App Toast */
-    .toast-pill {
-      position: fixed;
-      top: calc(var(--top-bar-height) + env(safe-area-inset-top) + 12px);
-      left: 50%;
-      transform: translateX(-50%) translateY(-20px);
-      background: var(--text-main);
-      color: #FFFFFF;
-      padding: 10px 18px;
-      border-radius: 30px;
-      font-size: 13px;
-      font-weight: 700;
-      box-shadow: var(--shadow-float);
-      z-index: 150;
-      opacity: 0;
-      pointer-events: none;
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-      white-space: nowrap;
-      max-width: 90vw;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .toast-pill.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    .empty-state {
-      text-align: center;
-      padding: 36px 18px;
-      background: var(--bg-card);
-      border: 1px dashed var(--border-light);
-      border-radius: var(--radius-lg);
-      color: var(--text-muted);
-    }
-
-    .empty-state-icon {
-      font-size: 34px;
-      margin-bottom: 8px;
+    /* ==================== RESPONSIVE BREAKPOINTS ==================== */
+    @media (min-width: 640px) {
+      .hero-actions {
+        flex-direction: row;
+      }
+
+      .btn {
+        width: auto;
+      }
+
+      .study-grid,
+      .gallery-grid,
+      .directory-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 768px) {
+      .nav-toggle {
+        display: none;
+      }
+
+      .primary-nav {
+        display: block;
+        position: static;
+        background: transparent;
+        border: none;
+        padding: 0;
+      }
+
+      .primary-nav ul {
+        flex-direction: row;
+        gap: 1.25rem;
+      }
+
+      .hero h1 {
+        font-size: 2.85rem;
+      }
+
+      .section-header {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+
+      .notices-grid,
+      .notes-grid,
+      .mcq-options {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.2fr 1fr 1fr;
+      }
+
+      .footer-bottom-inner {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .study-grid,
+      .directory-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
     }
   </style>
 </head>
 <body>
 
-<div class="app-shell">
-  <!-- Floating In-App Toast -->
-  <div id="toast" class="toast-pill">Saved!</div>
+  <!-- ==================== 1. HEADER & NAVIGATION ==================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge" aria-hidden="true">XII-B</span>
+        <div class="brand-text">
+          <span class="brand-title">Class XII-B | CBSE</span>
+          <!-- EDIT HERE: Replace with your school name -->
+          <span class="brand-subtitle">[Your School Name Here]</span>
+        </div>
+      </a>
 
-  <!-- Top Navigation Bar -->
-  <header class="top-bar">
-    <div class="brand-wrap" onclick="navigateTo('home')">
-      <div class="brand-logo">LC</div>
-      <span class="brand-text">luckychawlla</span>
-    </div>
-    <div class="top-actions">
-      <span id="roleBadge" class="role-pill">Student</span>
-      <button class="menu-btn" onclick="toggleTopMenu()" aria-label="Open Menu">
-        <span>Menu</span>
-        <span>☰</span>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+        <span class="hamburger"></span>
       </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#notices">Notices</a></li>
+          <li><a href="#timetable">Timetable</a></li>
+          <li><a href="#study-hub">Study Material</a></li>
+          <li><a href="#bst-ch4">BSt Ch-4 Hub</a></li>
+          <li><a href="#gallery">Photo Gallery</a></li>
+          <li><a href="#directory">Directory</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <!-- Top-Right Menu Drawer -->
-  <div id="menuBackdrop" class="dropdown-backdrop" onclick="closeTopMenu()"></div>
-  <nav id="topMenuDrawer" class="top-menu-drawer">
-    <button class="menu-item" onclick="openSubpage('notes')">
-      <span class="menu-item-icon">📘</span>
-      <span>Chapter Notes</span>
-    </button>
-    <button class="menu-item" onclick="openSubpage('quizzes')">
-      <span class="menu-item-icon">⚡</span>
-      <span>Practice Quizzes</span>
-    </button>
-    <button class="menu-item" onclick="openSubpage('downloads')">
-      <span class="menu-item-icon">📥</span>
-      <span>Downloads</span>
-    </button>
-  </nav>
+  <main>
 
-  <!-- Main Viewport -->
-  <main class="main-viewport" id="mainViewport">
-
-    <!-- ==================== 1. HOME TAB ==================== -->
-    <section id="view-home" class="view-section active">
-      <div class="hero-card">
-        <span class="hero-badge">Class 12 Business Studies</span>
-        <h1 class="hero-title">luckychawlla</h1>
-        <p class="hero-tagline">Learn and grow your business skills.</p>
-      </div>
-
-      <div class="section-label">
-        <span>Quick Study Arena</span>
-      </div>
-
-      <div class="quick-grid">
-        <button class="action-card" onclick="openSubpage('casestudies')">
-          <div class="action-icon">🧩</div>
-          <div>
-            <h3>Case Study Arena</h3>
-            <p>Board-style case problems & CBSE Sample Papers</p>
-          </div>
-        </button>
-
-        <button class="action-card" onclick="openSubpage('notes')">
-          <div class="action-icon">📚</div>
-          <div>
-            <h3>Chapter-Wise Notes</h3>
-            <p>Part A & B crisp summaries + MCQ Practice Quiz</p>
-          </div>
-        </button>
-      </div>
-
-      <div class="section-label">
-        <span>Daily Brain Check</span>
-      </div>
-
-      <!-- Interactive Spotlight Box: Question of the Day -->
-      <div class="spotlight-card">
-        <div class="spotlight-header">
-          <span class="spotlight-tag">🎯 Question of the Day</span>
-          <button class="next-q-btn" onclick="nextSpotlightQuestion()">Next Question ↻</button>
-        </div>
-        <div id="qotdChapter" class="qotd-chapter">Chapter 1 • Nature & Significance of Management</div>
-        <div id="qotdQuestion" class="qotd-question">Loading question...</div>
-        <div id="qotdOptions" class="qotd-options"></div>
-        <div id="qotdExplanation" class="qotd-explanation"></div>
-      </div>
-
-      <footer class="app-footer">
-        luckychawlla • Class 12 Business Studies Hub
-      </footer>
-    </section>
-
-    <!-- ==================== SUBPAGES (Notes, Case Studies, Quizzes, Downloads) ==================== -->
-    <section id="view-subpage" class="view-section">
-      <div class="subpage-header">
-        <button class="back-btn" onclick="navigateTo('home')">←</button>
-        <h2 id="subpageTitle" class="subpage-title">Chapter Notes</h2>
-      </div>
-      <div id="subpageBody"></div>
-      <footer class="app-footer">luckychawlla</footer>
-    </section>
-
-    <!-- ==================== 2. CHAT TAB ==================== -->
-    <section id="view-chat" class="view-section">
-      <!-- Not Logged In Prompt -->
-      <div id="chatLoggedOut" class="empty-state">
-        <div class="empty-state-icon">💬</div>
-        <h3 style="color: var(--text-main); margin-bottom: 6px;">Teacher-Student Doubt Portal</h3>
-        <p style="font-size: 13.5px; margin-bottom: 16px;">Sign in with your Google account to ask Business Studies doubts directly or attach notebook photos.</p>
-        <button class="btn-primary" onclick="signInWithGoogle()">Sign in with Google</button>
-      </div>
-
-      <!-- Teacher Admin Desk (List of Students) -->
-      <div id="teacherDeskView" style="display: none;">
-        <div class="section-label" style="margin-top: 2px;">
-          <span>Teacher Admin Desk</span>
-          <span id="studentCountPill" style="color: var(--primary-emerald);">0 Students</span>
-        </div>
-        <p style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 12px;">
-          Tap any student to open their doubt chat, or tap <strong>Audit</strong> to update their 4 progress badges.
+    <!-- ==================== 2. HERO BANNER ==================== -->
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="session-pill">CBSE Board &bull; Academic Session 2026–27</span>
+        <h1>Welcome to Class XII-B</h1>
+        <!-- EDIT HERE: Customize your batch motto -->
+        <p class="hero-motto">
+          "Discipline, Curiosity, and Excellence — Preparing Together for Board Success and Beyond."
         </p>
-        <div id="teacherStudentList"></div>
-      </div>
-
-      <!-- Active Chat Conversation (Used by Student directly, or Teacher when a student is selected) -->
-      <div id="activeChatBox" class="chat-container" style="display: none;">
-        <div class="chat-header-bar">
-          <div style="display: flex; align-items: center; gap: 10px; min-width: 0;">
-            <button id="teacherBackToDeskBtn" class="back-btn" style="display: none; width: 32px; height: 32px; font-size: 15px;" onclick="closeTeacherChatThread()">←</button>
-            <div style="min-width: 0;">
-              <div id="chatPartnerName" style="font-size: 14.5px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Lucky Chawlla (Teacher)</div>
-              <div id="chatPartnerSub" style="font-size: 11.5px; color: var(--primary-emerald); font-weight: 600;">Class 12 Business Studies Mentor</div>
-            </div>
-          </div>
-          <button id="chatAuditShortcutBtn" class="audit-btn" style="display: none;" onclick="openAuditModal(activeChatStudentEmail)">Audit ✓</button>
-        </div>
-
-        <div id="messagesList" class="messages-scroll"></div>
-
-        <div class="chat-composer">
-          <div id="studentTopicRow" class="topic-select-row">
-            <select id="doubtTopicSelect" class="topic-select" aria-label="Select Doubt Topic">
-              <option value="Part A: Management & Principles">❓ Topic: Part A: Management & Principles</option>
-              <option value="Part B: Finance & Marketing">❓ Topic: Part B: Finance & Marketing</option>
-              <option value="Case Studies">❓ Topic: Case Studies</option>
-              <option value="Project File / Exam Prep">❓ Topic: Project File / Exam Prep</option>
-            </select>
-          </div>
-
-          <div id="attachmentPreviewBar" class="attachment-preview-bar">
-            <span>📎 Notebook photo attached</span>
-            <button onclick="clearPendingAttachment()" style="background:none; border:none; color:var(--danger-red); font-weight:800; cursor:pointer;">Remove ✕</button>
-          </div>
-
-          <div class="composer-input-row">
-            <label class="attach-btn" title="Attach Notebook Photo">
-              📷
-              <input type="file" id="chatPhotoInput" accept="image/*" style="display:none;" onchange="handleChatPhotoSelect(event)" />
-            </label>
-            <input type="text" id="chatMessageInput" class="chat-input" placeholder="Type your doubt or reply..." onkeydown="if(event.key==='Enter') sendChatMessage()" />
-            <button class="send-btn" onclick="sendChatMessage()" aria-label="Send Message">➤</button>
-          </div>
+        <div class="hero-actions">
+          <a href="https://cbseacademic.nic.in/curriculum_2026.html" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+            Download CBSE Syllabus
+          </a>
+          <a href="#notices" id="viewExamScheduleBtn" class="btn btn-outline-light">
+            View Exam Schedule
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 3. PROFILE TAB ==================== -->
-    <section id="view-profile" class="view-section">
-      <!-- Logged Out State -->
-      <div id="profileLoggedOut" class="empty-state">
-        <div class="empty-state-icon">🎓</div>
-        <h3 style="color: var(--text-main); margin-bottom: 6px;">Student & Teacher Account</h3>
-        <p style="font-size: 13.5px; margin-bottom: 16px;">Sign in with Google to view your Class 12 Commerce profile and track your 4 progress badges.</p>
-        <button class="btn-primary" onclick="signInWithGoogle()">Continue with Google</button>
-      </div>
+    <!-- ==================== 3. INTERACTIVE NOTICE BOARD ==================== -->
+    <section class="section" id="notices">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Notice Board</h2>
+            <p class="section-subtitle">Latest CBSE circulars, board practical updates, and class announcements.</p>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter notices by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="exams">Exams</button>
+            <button type="button" class="filter-btn" data-filter="holidays">Holidays</button>
+            <button type="button" class="filter-btn" data-filter="circulars">Circulars</button>
+          </div>
+        </div>
 
-      <!-- Logged In State -->
-      <div id="profileLoggedIn" style="display: none;">
-        <div class="profile-card">
-          <div class="avatar-wrapper">
-            <img id="profileAvatarImg" class="avatar-img" src="" alt="Profile Photo" />
-            <label class="avatar-edit-btn" title="Upload Photo">
-              📷
-              <input type="file" id="avatarUploadInput" accept="image/*" style="display:none;" onchange="handleAvatarUpload(event)" />
+        <div class="notices-grid" id="noticesContainer" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. WEEKLY TIMETABLE ==================== -->
+    <section class="section section-alt" id="timetable">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Weekly Timetable</h2>
+            <p class="section-subtitle">Monday to Saturday schedule &bull; School Hours: 8:00 AM – 2:00 PM</p>
+          </div>
+
+          <div class="timetable-controls">
+            <div class="stream-tabs" role="tablist" aria-label="Select stream timetable">
+              <button type="button" class="stream-tab active" role="tab" aria-selected="true" data-stream="science">Science</button>
+              <button type="button" class="stream-tab" role="tab" aria-selected="false" data-stream="commerce">Commerce</button>
+            </div>
+
+            <label class="today-toggle" for="highlightTodayToggle">
+              <input type="checkbox" id="highlightTodayToggle" checked />
+              <span class="toggle-track" aria-hidden="true"></span>
+              <span>Highlight Today</span>
             </label>
           </div>
-          <h3 id="profileDisplayEmail" style="font-size: 13px; color: var(--text-muted); margin-bottom: 14px;">student@gmail.com</h3>
-
-          <div class="form-group">
-            <label for="profileNameInput">Full Name</label>
-            <input type="text" id="profileNameInput" class="form-control" placeholder="Enter your full name" />
-          </div>
-
-          <div id="studentClassField" class="form-group">
-            <label for="profileClassSelect">Class / Section</label>
-            <select id="profileClassSelect" class="form-control">
-              <option value="Class 12 Commerce">Class 12 Commerce</option>
-            </select>
-          </div>
-
-          <button class="btn-primary" onclick="saveUserProfile()">Save Profile Details</button>
         </div>
 
-        <!-- 4 Student Progress Tracker Badges -->
-        <div id="studentBadgesCard" class="content-card">
-          <div style="display:flex; justify-content:space-between; align-items:center;">
-            <h4 style="margin-bottom:0;">My Exam Readiness Tracker</h4>
-            <span id="badgeScoreText" class="pill-tag" style="margin-bottom:0;">0 / 4 Completed</span>
-          </div>
-          <p style="font-size: 12px; margin-top: 4px;">Verified by your teacher during notebook & project audits.</p>
+        <p class="today-status" id="todayStatus" aria-live="polite"></p>
 
-          <div class="badges-grid">
-            <div id="badge-classwork" class="tracker-badge">
-              <div class="badge-status-icon">○</div>
-              <div>
-                <div class="badge-info-title">Classwork Register</div>
-                <div class="badge-info-sub">Pending</div>
-              </div>
-            </div>
+        <div class="table-wrapper">
+          <table class="timetable">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Period 1<br /><small>08:15–09:00</small></th>
+                <th>Period 2<br /><small>09:00–09:45</small></th>
+                <th>Period 3<br /><small>09:45–10:30</small></th>
+                <th>Period 4<br /><small>10:30–11:15</small></th>
+                <th class="break-col">Break<br /><small>11:15–11:45</small></th>
+                <th>Period 5<br /><small>11:45–12:30</small></th>
+                <th>Period 6<br /><small>12:30–01:15</small></th>
+                <th>Period 7<br /><small>01:15–02:00</small></th>
+              </tr>
+            </thead>
+            <tbody id="timetableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
 
-            <div id="badge-homework" class="tracker-badge">
-              <div class="badge-status-icon">○</div>
-              <div>
-                <div class="badge-info-title">Homework Assignments</div>
-                <div class="badge-info-sub">Pending</div>
-              </div>
-            </div>
-
-            <div id="badge-preboard" class="tracker-badge">
-              <div class="badge-status-icon">○</div>
-              <div>
-                <div class="badge-info-title">Pre-Board Revision</div>
-                <div class="badge-info-sub">Pending</div>
-              </div>
-            </div>
-
-            <div id="badge-project" class="tracker-badge">
-              <div class="badge-status-icon">○</div>
-              <div>
-                <div class="badge-info-title">Project File</div>
-                <div class="badge-info-sub">Pending</div>
-              </div>
-            </div>
+    <!-- ==================== 5. CBSE STUDY HUB ==================== -->
+    <section class="section" id="study-hub">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>CBSE Study Hub</h2>
+            <p class="section-subtitle">Quick access to NCERT textbooks, CBSE Sample Question Papers (SQP), and practical lab manuals.</p>
           </div>
         </div>
 
-        <button class="btn-secondary" style="margin-top: 8px; color: var(--danger-red); border-color: #FECACA; background: #FEF2F2;" onclick="signOutUser()">
-          Sign Out
-        </button>
+        <!-- EDIT HERE: Replace links with your Google Drive / PDF URLs -->
+        <div class="study-grid">
+          <article class="subject-card">
+            <div class="subject-header">
+              <h3>Business Studies</h3>
+              <span class="code-badge">Code 054</span>
+            </div>
+            <p>Principles &amp; Functions of Management, Business Finance, and Marketing case studies.</p>
+            <ul class="resource-links">
+              <li><a href="#bst-ch4">Open Chapter 4: Planning Hub</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT Textbook PDF</a></li>
+              <li><a href="https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html" target="_blank" rel="noopener noreferrer">CBSE Sample Papers</a></li>
+            </ul>
+          </article>
 
-        <footer class="app-footer">luckychawlla</footer>
+          <article class="subject-card">
+            <div class="subject-header">
+              <h3>Accountancy</h3>
+              <span class="code-badge">Code 055</span>
+            </div>
+            <p>Partnership Accounts, Company Accounts, Ratio Analysis, and Cash Flow Statements.</p>
+            <ul class="resource-links">
+              <li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT Textbook PDF</a></li>
+              <li><a href="https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html" target="_blank" rel="noopener noreferrer">CBSE Sample Papers</a></li>
+              <li><a href="#study-hub">Project Work Guidelines</a></li>
+            </ul>
+          </article>
+
+          <article class="subject-card">
+            <div class="subject-header">
+              <h3>Economics</h3>
+              <span class="code-badge">Code 030</span>
+            </div>
+            <p>Introductory Macroeconomics and Indian Economic Development data tables &amp; case studies.</p>
+            <ul class="resource-links">
+              <li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT Textbook PDF</a></li>
+              <li><a href="https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html" target="_blank" rel="noopener noreferrer">CBSE Sample Papers</a></li>
+              <li><a href="#study-hub">Economics Project Manual</a></li>
+            </ul>
+          </article>
+
+          <article class="subject-card">
+            <div class="subject-header">
+              <h3>English Core</h3>
+              <span class="code-badge">Code 301</span>
+            </div>
+            <p>Flamingo &amp; Vistas chapter summaries, writing skills formats, and unseen passage drills.</p>
+            <ul class="resource-links">
+              <li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT Flamingo &amp; Vistas</a></li>
+              <li><a href="https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html" target="_blank" rel="noopener noreferrer">CBSE Sample Papers</a></li>
+              <li><a href="#study-hub">ALS Project Guidelines</a></li>
+            </ul>
+          </article>
+
+          <article class="subject-card">
+            <div class="subject-header">
+              <h3>Physics</h3>
+              <span class="code-badge">Code 042</span>
+            </div>
+            <p>Electrostatics, Optics, Dual Nature, and Semiconductor Electronics resources.</p>
+            <ul class="resource-links">
+              <li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT Textbook PDF</a></li>
+              <li><a href="https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html" target="_blank" rel="noopener noreferrer">CBSE Sample Papers</a></li>
+              <li><a href="#study-hub">Lab Manual &amp; Practical File</a></li>
+            </ul>
+          </article>
+
+          <article class="subject-card">
+            <div class="subject-header">
+              <h3>Chemistry</h3>
+              <span class="code-badge">Code 043</span>
+            </div>
+            <p>Physical, Organic, and Inorganic chemistry notes, named reactions, and titration guides.</p>
+            <ul class="resource-links">
+              <li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT Textbook PDF</a></li>
+              <li><a href="https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html" target="_blank" rel="noopener noreferrer">CBSE Sample Papers</a></li>
+              <li><a href="#study-hub">Salt Analysis Lab Manual</a></li>
+            </ul>
+          </article>
+
+          <article class="subject-card">
+            <div class="subject-header">
+              <h3>Mathematics</h3>
+              <span class="code-badge">Code 041</span>
+            </div>
+            <p>Calculus, Matrices, Vectors, 3D Geometry formula sheets, and case-study practice sets.</p>
+            <ul class="resource-links">
+              <li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT &amp; Exemplar PDF</a></li>
+              <li><a href="https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html" target="_blank" rel="noopener noreferrer">CBSE Sample Papers</a></li>
+              <li><a href="#study-hub">Maths Activities Manual</a></li>
+            </ul>
+          </article>
+
+          <article class="subject-card">
+            <div class="subject-header">
+              <h3>Biology</h3>
+              <span class="code-badge">Code 044</span>
+            </div>
+            <p>Genetics, Biotechnology, Ecology diagrams, and board spotting preparation guides.</p>
+            <ul class="resource-links">
+              <li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT Textbook PDF</a></li>
+              <li><a href="https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html" target="_blank" rel="noopener noreferrer">CBSE Sample Papers</a></li>
+              <li><a href="#study-hub">Biology Lab Manual</a></li>
+            </ul>
+          </article>
+
+          <article class="subject-card">
+            <div class="subject-header">
+              <h3>Computer Science / IP</h3>
+              <span class="code-badge">083 / 065</span>
+            </div>
+            <p>Python programming, Pandas/DataFrames, SQL queries, and Computer Networks.</p>
+            <ul class="resource-links">
+              <li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT Textbook PDF</a></li>
+              <li><a href="https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html" target="_blank" rel="noopener noreferrer">CBSE Sample Papers</a></li>
+              <li><a href="#study-hub">Python &amp; SQL Lab Manual</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. BUSINESS STUDIES CH-4: PLANNING HUB ==================== -->
+    <section class="section section-alt" id="bst-ch4">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Business Studies &bull; Chapter 4: Planning</h2>
+            <p class="section-subtitle">NCERT Revision Notes, Interactive MCQ Practice Quiz, and Sorted CBSE PYQs (2023–2026 trends).</p>
+          </div>
+
+          <div class="stream-tabs" role="tablist" aria-label="Chapter 4 Study Modes">
+            <button type="button" class="ch4-tab stream-tab active" role="tab" aria-selected="true" data-panel="notesPanel">Notes</button>
+            <button type="button" class="ch4-tab stream-tab" role="tab" aria-selected="false" data-panel="mcqPanel">MCQ Quiz</button>
+            <button type="button" class="ch4-tab stream-tab" role="tab" aria-selected="false" data-panel="pyqPanel">Sorted PYQs</button>
+          </div>
+        </div>
+
+        <!-- PANEL 1: REVISION NOTES -->
+        <div class="ch4-panel" id="notesPanel">
+          <div class="notes-grid">
+            <article class="note-box">
+              <h3>1. Meaning &amp; Core Features</h3>
+              <p><strong>Planning</strong> is deciding in advance <em>what to do</em> and <em>how to do it</em>. It bridges the gap between where we are and where we want to go.</p>
+              <ul class="note-list">
+                <li><strong>Focuses on Achieving Objectives:</strong> Purposeful activity tied to specific goals.</li>
+                <li><strong>Primary Function:</strong> Precedes Organising, Staffing, Directing, and Controlling.</li>
+                <li><strong>Pervasive:</strong> Required at Top, Middle, and Operational levels across all departments.</li>
+                <li><strong>Continuous &amp; Futuristic:</strong> Ongoing cycle based on forecasting future conditions.</li>
+                <li><strong>Mental Exercise &amp; Decision-Making:</strong> Demands foresight, sound judgement, and choosing the best alternative.</li>
+              </ul>
+            </article>
+
+            <article class="note-box">
+              <h3>2. Importance &amp; Limitations</h3>
+              <p><strong>Importance (6 Points):</strong> Provides direction, reduces risks of uncertainty, reduces overlapping and wasteful activities, promotes innovative ideas, facilitates decision-making, and establishes standards for controlling.</p>
+              <p class="mt-sm"><strong>Limitations (High-Frequency PYQ):</strong> Leads to rigidity, may not work in a dynamic environment, reduces creativity, involves huge costs, time-consuming process, and does not guarantee success.</p>
+            </article>
+
+            <article class="note-box">
+              <h3>3. 7 Steps of the Planning Process</h3>
+              <ol class="note-ordered">
+                <li><strong>Setting Objectives:</strong> Define clear targets for the whole firm and each department.</li>
+                <li><strong>Developing Premises:</strong> Make assumptions about future market conditions and demand.</li>
+                <li><strong>Identifying Alternative Courses of Action:</strong> List all possible ways to reach goals.</li>
+                <li><strong>Evaluating Alternative Courses:</strong> Weigh pros, cons, risk, and profitability of each option.</li>
+                <li><strong>Selecting an Alternative:</strong> The real point of decision-making.</li>
+                <li><strong>Implementing the Plan:</strong> Put the chosen plan into action with resources.</li>
+                <li><strong>Follow-up Action:</strong> Monitor progress to ensure objectives are met on schedule.</li>
+              </ol>
+            </article>
+
+            <article class="note-box">
+              <h3>4. Types of Plans (#1 Most Repeated PYQ)</h3>
+              <ul class="note-list">
+                <li><strong>Single-Use Plans (One-time events):</strong> <em>Budget</em> (numerical statement of expected results; also a control tool) &amp; <em>Programme</em> (detailed blueprint covering objectives, policies, procedures, rules, and resources).</li>
+                <li><strong>Standing Plans (Recurring activities):</strong> <em>Policy</em> (general guideline for decisions), <em>Procedure</em> (chronological sequence of steps), <em>Method</em> (standardised way of doing one step), and <em>Rule</em> (strict statement with no discretion).</li>
+                <li><strong>Core Strategic Blueprint:</strong> <em>Objectives</em> (desired end results) &amp; <em>Strategy</em> (comprehensive long-term plan responding to the business environment).</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- PANEL 2: INTERACTIVE MCQ QUIZ -->
+        <div class="ch4-panel" id="mcqPanel" hidden>
+          <div class="quiz-topbar">
+            <span id="quizScoreBadge" class="date-badge">Score: 0 / 10</span>
+            <button type="button" id="resetQuizBtn" class="filter-btn">Reset Quiz</button>
+          </div>
+          <div class="mcq-list" id="mcqContainer"></div>
+        </div>
+
+        <!-- PANEL 3: SORTED PYQs -->
+        <div class="ch4-panel" id="pyqPanel" hidden>
+          <div class="filter-group pyq-filters" role="group" aria-label="Filter PYQs by marks">
+            <button type="button" class="pyq-filter-btn filter-btn active" data-marks="all">All PYQs</button>
+            <button type="button" class="pyq-filter-btn filter-btn" data-marks="3">3 Marks</button>
+            <button type="button" class="pyq-filter-btn filter-btn" data-marks="4">4 Marks</button>
+            <button type="button" class="pyq-filter-btn filter-btn" data-marks="6">6 Marks</button>
+          </div>
+          <div class="pyq-list" id="pyqContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. PHOTO GALLERY ==================== -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Photo Gallery</h2>
+            <p class="section-subtitle">Highlights from academic exhibitions, morning assemblies, sports day, and practical sessions.</p>
+          </div>
+        </div>
+
+        <!-- EDIT HERE: Replace each placeholder div with <img src="YOUR_IMAGE_URL" alt="Description" /> -->
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <div class="gallery-placeholder">
+              <span>Add Photo 1<br /><small>Replace with image URL</small></span>
+            </div>
+            <figcaption>Annual Academic &amp; Innovation Exhibition 2026</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-placeholder">
+              <span>Add Photo 2<br /><small>Replace with image URL</small></span>
+            </div>
+            <figcaption>Board Practical &amp; Project Viva Session</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-placeholder">
+              <span>Add Photo 3<br /><small>Replace with image URL</small></span>
+            </div>
+            <figcaption>Student Council Investiture Ceremony</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <div class="gallery-placeholder">
+              <span>Add Photo 4<br /><small>Replace with image URL</small></span>
+            </div>
+            <figcaption>Class XII-B Group Photograph (2026–27)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. CLASS DIRECTORY & LEADERSHIP ==================== -->
+    <section class="section section-alt" id="directory">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Class Directory &amp; Leadership</h2>
+            <p class="section-subtitle">Faculty mentors and student representatives guiding Class XII-B.</p>
+          </div>
+        </div>
+
+        <h3 class="subsection-title">Class &amp; Subject Teachers</h3>
+        <!-- EDIT HERE: Update names, roles, and email addresses -->
+        <div class="directory-grid">
+          <article class="person-card featured-card">
+            <div class="avatar" aria-hidden="true">CT</div>
+            <div>
+              <span class="role-tag role-gold">Class Teacher</span>
+              <h4>Mr./Ms. [Class Teacher Name]</h4>
+              <p>PGT Business Studies &bull; Room 204</p>
+              <a href="mailto:classteacher@school.edu.in" class="contact-link">classteacher@school.edu.in</a>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar" aria-hidden="true">AC</div>
+            <div>
+              <span class="role-tag">Subject Teacher</span>
+              <h4>Mr./Ms. [Teacher Name]</h4>
+              <p>PGT Accountancy</p>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar" aria-hidden="true">EC</div>
+            <div>
+              <span class="role-tag">Subject Teacher</span>
+              <h4>Mr./Ms. [Teacher Name]</h4>
+              <p>PGT Economics</p>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar" aria-hidden="true">EN</div>
+            <div>
+              <span class="role-tag">Subject Teacher</span>
+              <h4>Mr./Ms. [Teacher Name]</h4>
+              <p>PGT English Core</p>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar" aria-hidden="true">SC</div>
+            <div>
+              <span class="role-tag">Subject Teacher</span>
+              <h4>Mr./Ms. [Teacher Name]</h4>
+              <p>PGT Physics / Chemistry</p>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar" aria-hidden="true">CS</div>
+            <div>
+              <span class="role-tag">Subject Teacher</span>
+              <h4>Mr./Ms. [Teacher Name]</h4>
+              <p>PGT Mathematics / CS / IP</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subsection-title">Student Council &amp; Class Representatives</h3>
+        <div class="directory-grid">
+          <article class="person-card">
+            <div class="avatar avatar-gold" aria-hidden="true">HB</div>
+            <div>
+              <span class="role-tag role-gold">Head Boy</span>
+              <h4>[Student Name]</h4>
+              <p>Student Council &bull; Class XII-B</p>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar avatar-gold" aria-hidden="true">HG</div>
+            <div>
+              <span class="role-tag role-gold">Head Girl</span>
+              <h4>[Student Name]</h4>
+              <p>Student Council &bull; Class XII-B</p>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar" aria-hidden="true">M1</div>
+            <div>
+              <span class="role-tag">Class Monitor</span>
+              <h4>[Student Name]</h4>
+              <p>Academic &amp; Attendance Coordinator</p>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar" aria-hidden="true">M2</div>
+            <div>
+              <span class="role-tag">Class Monitor</span>
+              <h4>[Student Name]</h4>
+              <p>Discipline &amp; Lab Coordinator</p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Fixed Bottom App Bar (3 Tabs: Home, Chat, Profile) -->
-  <nav class="bottom-bar">
-    <button id="tab-home" class="nav-tab active" onclick="navigateTo('home')">
-      <span class="tab-icon-wrap">🏠</span>
-      <span>Home</span>
-    </button>
+  <!-- ==================== 9. FOOTER & CONTACT ==================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-heading">Class XII-B | CBSE</h3>
+        <p class="footer-text">
+          Official class portal for Academic Session 2026–27. Built for transparent communication and board exam preparation.
+        </p>
+      </div>
 
-    <button id="tab-chat" class="nav-tab" onclick="navigateTo('chat')">
-      <span id="chatUnreadDot" class="unread-dot"></span>
-      <span class="tab-icon-wrap">💬</span>
-      <span>Chat</span>
-    </button>
+      <div>
+        <h4 class="footer-subheading">Official CBSE Portals</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.cbse.gov.in" target="_blank" rel="noopener noreferrer">CBSE Main Website (cbse.gov.in)</a></li>
+          <li><a href="https://cbseacademic.nic.in" target="_blank" rel="noopener noreferrer">CBSE Academic Portal (cbseacademic.nic.in)</a></li>
+          <li><a href="https://results.cbse.nic.in" target="_blank" rel="noopener noreferrer">CBSE Results Portal</a></li>
+          <li><a href="https://ncert.nic.in" target="_blank" rel="noopener noreferrer">NCERT Official Website</a></li>
+        </ul>
+      </div>
 
-    <button id="tab-profile" class="nav-tab" onclick="navigateTo('profile')">
-      <span class="tab-icon-wrap">👤</span>
-      <span>Profile</span>
-    </button>
-  </nav>
-</div>
-
-<!-- ==================== TEACHER AUDIT MODAL ==================== -->
-<div id="auditModal" class="modal-overlay" onclick="if(event.target===this) closeAuditModal()">
-  <div class="modal-box">
-    <h3 id="auditModalTitle">Student Progress Audit</h3>
-    <p id="auditModalSub">Tap each badge below to mark it verified for this student.</p>
-
-    <div id="auditToggle-classwork" class="audit-toggle-row" onclick="toggleAuditBadge('classwork')">
-      <span style="font-weight:700; font-size:14px;">1. Classwork Register</span>
-      <span id="auditCheck-classwork" style="font-weight:800; color:var(--primary-emerald);">Pending</span>
+      <div>
+        <h4 class="footer-subheading">School Contact Details</h4>
+        <!-- EDIT HERE: Replace with your school address, phone, and email -->
+        <address class="footer-contact">
+          <p><strong>[Your School Name Here]</strong></p>
+          <p>[School Street Address, City, State – PIN]</p>
+          <p>Phone: <a href="tel:+910000000000">+91-00000-00000</a></p>
+          <p>Email: <a href="mailto:info@school.edu.in">info@school.edu.in</a></p>
+          <p>CBSE Affiliation No.: [XXXXXXX]</p>
+        </address>
+      </div>
     </div>
 
-    <div id="auditToggle-homework" class="audit-toggle-row" onclick="toggleAuditBadge('homework')">
-      <span style="font-weight:700; font-size:14px;">2. Homework Assignments</span>
-      <span id="auditCheck-homework" style="font-weight:800; color:var(--primary-emerald);">Pending</span>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026–27 Class XII-B, [Your School Name Here]. All rights reserved.</p>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
     </div>
+  </footer>
 
-    <div id="auditToggle-preboard" class="audit-toggle-row" onclick="toggleAuditBadge('preboard')">
-      <span style="font-weight:700; font-size:14px;">3. Pre-Board Revision</span>
-      <span id="auditCheck-preboard" style="font-weight:800; color:var(--primary-emerald);">Pending</span>
-    </div>
-
-    <div id="auditToggle-project" class="audit-toggle-row" onclick="toggleAuditBadge('project')">
-      <span style="font-weight:700; font-size:14px;">4. Project File</span>
-      <span id="auditCheck-project" style="font-weight:800; color:var(--primary-emerald);">Pending</span>
-    </div>
-
-    <div style="display:flex; gap:10px; margin-top:16px;">
-      <button class="btn-secondary" onclick="closeAuditModal()">Cancel</button>
-      <button class="btn-primary" onclick="saveAuditProgress()">Save Audit</button>
-    </div>
-  </div>
-</div>
-
-<!-- ==================== CUSTOM DELETE CONFIRMATION MODAL ==================== -->
-<div id="deleteModal" class="modal-overlay" onclick="if(event.target===this) closeDeleteModal()">
-  <div class="modal-box">
-    <h3>Delete Message?</h3>
-    <p>This message will be permanently removed from the doubt conversation.</p>
-    <div style="display:flex; gap:10px;">
-      <button class="btn-secondary" onclick="closeDeleteModal()">Cancel</button>
-      <button class="btn-primary" style="background: var(--danger-red);" onclick="confirmDeleteMessage()">Delete</button>
-    </div>
-  </div>
-</div>
-
-<!-- ==================== IN-APP FULLSCREEN LIGHTBOX ==================== -->
-<div id="lightboxOverlay" class="lightbox-overlay" onclick="if(event.target===this) closeLightbox()">
-  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close Image">✕</button>
-  <img id="lightboxImage" class="lightbox-img" src="" alt="Full Size Notebook Attachment" />
-</div>
-
-<script>
-  /* =========================================================================
-     FIREBASE CONFIGURATION (Replace the placeholder values below with your own)
-     ========================================================================= */
-  const firebaseConfig = {
-    apiKey: "YOUR_API_KEY_HERE",
-    authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-    projectId: "YOUR_PROJECT_ID",
-    storageBucket: "YOUR_PROJECT_ID.appspot.com",
-    messagingSenderId: "YOUR_SENDER_ID",
-    appId: "YOUR_APP_ID"
-  };
-
-  // Teacher Admin Gmail Address
-  const TEACHER_EMAIL = "luckychawlla@gmail.com";
-
-  // Reliable Inline SVG Default Avatar (Never breaks offline or on slow networks)
-  const DEFAULT_AVATAR_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
-      <rect width="120" height="120" fill="#E6F4EE"/>
-      <circle cx="60" cy="46" r="22" fill="#0D6E4E"/>
-      <path d="M22 108c0-21 17-36 38-36s38 15 38 36" fill="#0D6E4E"/>
-    </svg>`
-  );
-
-  // Initialize Firebase Safely
-  let auth = null;
-  let db = null;
-  let isFirebaseConfigured = false;
-
-  try {
-    if (firebaseConfig.apiKey && !firebaseConfig.apiKey.includes("YOUR_API_KEY")) {
-      firebase.initializeApp(firebaseConfig);
-      auth = firebase.auth();
-      db = firebase.firestore();
-      isFirebaseConfigured = true;
-    }
-  } catch (err) {
-    console.warn("Firebase initialization awaiting config:", err);
-  }
-
-  /* =========================================================================
-     CLASS 12 BUSINESS STUDIES INTERACTIVE CONTENT (8 Spotlight MCQs + Pages)
-     ========================================================================= */
-  const QOTD_BANK = [
-    {
-      chapter: "Ch 1 • Nature & Significance of Management",
-      question: "Which force binds all other functions of management together and is known as the 'essence of management'?",
-      options: ["A) Cooperation", "B) Coordination", "C) Decentralisation", "D) Supervision"],
-      answerIndex: 1,
-      explanation: "Coordination is called the essence of management because it harmonises all activities across planning, organising, staffing, directing, and controlling."
-    },
-    {
-      chapter: "Ch 2 • Principles of Management",
-      question: "According to Henri Fayol, which principle states that an employee should receive orders from only one superior?",
-      options: ["A) Unity of Direction", "B) Scalar Chain", "C) Unity of Command", "D) Esprit de Corps"],
-      answerIndex: 2,
-      explanation: "Unity of Command prevents dual subordination and confusion by ensuring each subordinate reports to one boss."
-    },
-    {
-      chapter: "Ch 3 • Business Environment",
-      question: "A sudden rise in digital UPI payments across India due to smartphone adoption belongs to which dimension of Business Environment?",
-      options: ["A) Technological & Social Environment", "B) Legal Environment", "C) Political Environment", "D) Ecological Environment"],
-      answerIndex: 0,
-      explanation: "Digital payment platforms reflect Technological advancement paired with changing Social habits of consumers."
-    },
-    {
-      chapter: "Ch 4 • Planning",
-      question: "Which type of plan specifies the exact chronological steps to be followed in performing a routine activity?",
-      options: ["A) Policy", "B) Strategy", "C) Procedure", "D) Budget"],
-      answerIndex: 2,
-      explanation: "A Procedure lays down the exact step-by-step sequence of actions required to handle a regular business process."
-    },
-    {
-      chapter: "Ch 5 • Organising",
-      question: "When a manager delegates authority to a subordinate, what happens to the manager's ultimate accountability?",
-      options: ["A) It is completely transferred", "B) It remains with the manager", "C) It is shared 50-50", "D) It disappears"],
-      answerIndex: 1,
-      explanation: "Authority can be delegated and responsibility assumed, but ultimate accountability is absolute and can never be delegated."
-    },
-    {
-      chapter: "Ch 7 • Directing",
-      question: "In Maslow's Need Hierarchy Theory, job security and pension plans satisfy which category of needs?",
-      options: ["A) Basic Physiological Needs", "B) Safety / Security Needs", "C) Esteem Needs", "D) Self-Actualisation Needs"],
-      answerIndex: 1,
-      explanation: "Safety/Security needs protect employees from future physical and economic risks through stable income and job security."
-    },
-    {
-      chapter: "Ch 9 • Financial Management",
-      question: "Higher use of debt in capital structure increases Return on Equity (ROE) only when:",
-      options: ["A) Cost of debt is higher than ROI", "B) Return on Investment (ROI) exceeds cost of debt", "C) Tax rate is zero", "D) Fixed operating costs are high"],
-      answerIndex: 1,
-      explanation: "This is called Trading on Equity—financial leverage works favourably only when ROI > Interest rate on debt."
-    },
-    {
-      chapter: "Ch 11 • Marketing Management",
-      question: "Which marketing management philosophy focuses primarily on customer satisfaction alongside societal well-being?",
-      options: ["A) Production Concept", "B) Product Concept", "C) Selling Concept", "D) Societal Marketing Concept"],
-      answerIndex: 3,
-      explanation: "The Societal Marketing Concept balances customer satisfaction, company profits, and long-term public welfare."
-    }
-  ];
-
-  let currentQIndex = 0;
-
-  function renderSpotlightQuestion() {
-    const item = QOTD_BANK[currentQIndex];
-    document.getElementById("qotdChapter").textContent = item.chapter;
-    document.getElementById("qotdQuestion").textContent = item.question;
-
-    const expBox = document.getElementById("qotdExplanation");
-    expBox.classList.remove("show");
-    expBox.innerHTML = `<strong>✅ Explanation:</strong> ${item.explanation}`;
-
-    const optsContainer = document.getElementById("qotdOptions");
-    optsContainer.innerHTML = "";
-    item.options.forEach((optText, idx) => {
-      const btn = document.createElement("button");
-      btn.className = "qotd-opt";
-      btn.textContent = optText;
-      btn.onclick = () => handleQotdChoice(idx);
-      optsContainer.appendChild(btn);
-    });
-  }
-
-  function handleQotdChoice(selectedIdx) {
-    const item = QOTD_BANK[currentQIndex];
-    const buttons = document.querySelectorAll(".qotd-opt");
-    buttons.forEach((btn, idx) => {
-      btn.disabled = true;
-      if (idx === item.answerIndex) {
-        btn.classList.add("correct");
-      } else if (idx === selectedIdx) {
-        btn.classList.add("wrong");
+  <!-- ==================== EMBEDDED INTERACTIVE SCRIPT ==================== -->
+  <script>
+    // ==================== 1. EDITABLE NOTICES DATA ====================
+    const NOTICES = [
+      {
+        title: "Pre-Board Examination I Schedule Released",
+        date: "05 Dec 2026",
+        category: "exams",
+        priority: "urgent",
+        description:
+          "Pre-Board I exams for Class XII-B begin on 10 December 2026. Reporting time is 8:15 AM in full school uniform with transparent writing boards."
+      },
+      {
+        title: "CBSE Board Practical File & Project Submission",
+        date: "12 Dec 2026",
+        category: "exams",
+        priority: "urgent",
+        description:
+          "All Business Studies, Accountancy, Economics, Physics, Chemistry, Biology, and CS/IP project files must be signed by subject teachers before the Winter Break."
+      },
+      {
+        title: "CBSE Practical Examinations Window (Session 2026–27)",
+        date: "01 Jan 2027",
+        category: "exams",
+        priority: "important",
+        description:
+          "External CBSE Board Practical Exams and Internal Assessments will be conducted in January 2027. Batch-wise dates will be posted shortly."
+      },
+      {
+        title: "Parent-Teacher Meeting (PTM) — Pre-Board Review",
+        date: "26 Dec 2026",
+        category: "circulars",
+        priority: "important",
+        description:
+          "Parents are requested to attend the PTM between 9:00 AM and 12:30 PM in Room 204 to review answer scripts and board preparation plans."
+      },
+      {
+        title: "Winter Vacation Notice",
+        date: "31 Dec 2026",
+        category: "holidays",
+        priority: "normal",
+        description:
+          "The school will remain closed for Winter Break from 31 December 2026 to 06 January 2027. Extra remedial classes for Class XII will be notified separately."
+      },
+      {
+        title: "CBSE Admit Card & LOC Verification Check",
+        date: "18 Jan 2027",
+        category: "circulars",
+        priority: "important",
+        description:
+          "Students must verify their subject codes, photograph, and spelling details with the Class Teacher before final admit card distribution."
       }
-    });
-    document.getElementById("qotdExplanation").classList.add("show");
-  }
-
-  function nextSpotlightQuestion() {
-    currentQIndex = (currentQIndex + 1) % QOTD_BANK.length;
-    renderSpotlightQuestion();
-  }
-
-  /* =========================================================================
-     STARTER SUBPAGES (Chapter Notes, Case Studies, Practice Quizzes, Downloads)
-     ========================================================================= */
-  const SUBPAGES_CONTENT = {
-    notes: {
-      title: "Chapter-Wise Notes",
-      html: `
-        <div class="content-card">
-          <span class="pill-tag">Part A • Principles & Functions of Management</span>
-          <h4>Chapters 1 to 8 Quick Revision</h4>
-          <p><strong>Ch 1:</strong> Management is goal-oriented, pervasive, multidimensional, continuous, group activity, dynamic, and intangible.<br>
-          <strong>Ch 2:</strong> Fayol's 14 Principles & Taylor's Scientific Management (Science not rule of thumb, Harmony not discord).<br>
-          <strong>Ch 3–8:</strong> Business Environment (PESTLE), Planning Steps, Functional vs Divisional Structure, Staffing, Directing & Controlling.</p>
-          <button class="btn-secondary" onclick="showToast('Part A starter summary loaded!')">View Full Part A Highlights</button>
-        </div>
-        <div class="content-card">
-          <span class="pill-tag">Part B • Business Finance & Marketing</span>
-          <h4>Chapters 9 to 12 Quick Revision</h4>
-          <p><strong>Ch 9 & 10:</strong> Financial Management (Investment, Financing & Dividend Decisions) & Financial Markets (Money Market vs Capital Market, SEBI functions).<br>
-          <strong>Ch 11 & 12:</strong> Marketing Mix (4 Ps: Product, Price, Place, Promotion) & Consumer Protection Act 2019 (6 Consumer Rights & 3-Tier Redressal).</p>
-          <button class="btn-secondary" onclick="openSubpage('quizzes')">Take Part B Practice Quiz →</button>
-        </div>
-      `
-    },
-    casestudies: {
-      title: "Case Study Arena",
-      html: `
-        <div class="content-card">
-          <span class="pill-tag">CBSE Board Case Study • 4 Marks</span>
-          <h4>Case 1: GreenLeaf Organics Ltd.</h4>
-          <p>Rohan, the Production Manager at GreenLeaf Organics, was asked by the CEO to manufacture 5,000 units in 10 days. However, Rohan was not given the authority to requisition raw materials from the store department, causing a 3-day delay. Identify and explain the principle of management violated here.</p>
-          <button class="btn-secondary" onclick="toggleCaseAnswer('caseAns1')">Reveal Marking Scheme Answer</button>
-          <div id="caseAns1" class="answer-box">
-            <strong>Principle Violated: Authority and Responsibility</strong> (Henri Fayol).<br>
-            There should be a balance between authority given and responsibility assigned. Granting responsibility without matching authority prevents a manager from completing tasks on time.
-          </div>
-        </div>
-
-        <div class="content-card">
-          <span class="pill-tag">CBSE Board Case Study • 4 Marks</span>
-          <h4>Case 2: Apex ElectroMart</h4>
-          <p>Apex ElectroMart raised ₹50 Crore through 8% Debentures to expand its retail chain. Its Return on Investment (ROI) is 15%. Will this decision benefit equity shareholders? Name the financial concept involved.</p>
-          <button class="btn-secondary" onclick="toggleCaseAnswer('caseAns2')">Reveal Marking Scheme Answer</button>
-          <div id="caseAns2" class="answer-box">
-            <strong>Yes, it will increase EPS for equity shareholders.</strong><br>
-            <strong>Concept: Trading on Equity (Favourable Financial Leverage)</strong> because Return on Investment (15%) is higher than the after-tax cost of debt (8%).
-          </div>
-        </div>
-      `
-    },
-    quizzes: {
-      title: "MCQ Practice Quizzes",
-      html: `
-        <div class="content-card">
-          <span class="pill-tag">Rapid Self-Test</span>
-          <h4>Quick Board Drill (Tap an option)</h4>
-          <p><strong>1.</strong> Which function of management compares actual performance with planned standards?</p>
-          <div style="display:flex; flex-direction:column; gap:7px; margin-bottom:10px;">
-            <button class="qotd-opt" onclick="this.classList.add('wrong')">A) Organising</button>
-            <button class="qotd-opt" onclick="this.classList.add('correct'); showToast('Spot on! Controlling measures & corrects deviations.')">B) Controlling</button>
-            <button class="qotd-opt" onclick="this.classList.add('wrong')">C) Staffing</button>
-          </div>
-        </div>
-        <div class="content-card">
-          <span class="pill-tag">More Practice</span>
-          <h4>Want More Daily Questions?</h4>
-          <p>Use the <strong>Question of the Day</strong> box on the Home screen to cycle through all 8 syllabus-aligned board questions anytime.</p>
-          <button class="btn-primary" onclick="navigateTo('home')">Back to Home Spotlight</button>
-        </div>
-      `
-    },
-    downloads: {
-      title: "Downloads & Sample Papers",
-      html: `
-        <div class="content-card">
-          <span class="pill-tag">CBSE 2026-27 Pattern</span>
-          <h4>Class 12 Business Studies Sample Paper</h4>
-          <p>Includes 20 MCQs (1 mark each), 4 Short Answer I (3 marks), 6 Short Answer II (4 marks), and 4 Long Answer questions (6 marks) — Total 80 Marks.</p>
-          <button class="btn-primary" onclick="showToast('Add your Google Drive PDF link here anytime!')">📄 Sample Question Paper (PDF Placeholder)</button>
-        </div>
-        <div class="content-card">
-          <span class="pill-tag">Project Guidelines</span>
-          <h4>CBSE Class 12 BST Project File Format</h4>
-          <p>Covers Principles of Management, Stock Exchange, Marketing Management, and Elements of Business Environment (20 Marks Viva + File).</p>
-          <button class="btn-secondary" onclick="showToast('Project checklist ready!')">📋 Project Checklist & Rubrics</button>
-        </div>
-      `
-    }
-  };
-
-  function openSubpage(key) {
-    closeTopMenu();
-    const page = SUBPAGES_CONTENT[key];
-    if (!page) return;
-    document.getElementById("subpageTitle").textContent = page.title;
-    document.getElementById("subpageBody").innerHTML = page.html;
-
-    document.querySelectorAll(".view-section").forEach(sec => sec.classList.remove("active"));
-    document.getElementById("view-subpage").classList.add("active");
-    document.getElementById("mainViewport").scrollTop = 0;
-  }
-
-  function toggleCaseAnswer(id) {
-    const el = document.getElementById(id);
-    if (el) el.classList.toggle("open");
-  }
-
-  /* =========================================================================
-     NAVIGATION & MENU HELPERS
-     ========================================================================= */
-  function navigateTo(tabName) {
-    closeTopMenu();
-    document.querySelectorAll(".view-section").forEach(sec => sec.classList.remove("active"));
-    document.querySelectorAll(".nav-tab").forEach(tab => tab.classList.remove("active"));
-
-    const targetView = document.getElementById("view-" + tabName);
-    const targetTab = document.getElementById("tab-" + tabName);
-    if (targetView) targetView.classList.add("active");
-    if (targetTab) targetTab.classList.add("active");
-
-    document.getElementById("mainViewport").scrollTop = 0;
-  }
-
-  function toggleTopMenu() {
-    document.getElementById("topMenuDrawer").classList.toggle("open");
-    document.getElementById("menuBackdrop").classList.toggle("open");
-  }
-
-  function closeTopMenu() {
-    document.getElementById("topMenuDrawer").classList.remove("open");
-    document.getElementById("menuBackdrop").classList.remove("open");
-  }
-
-  let toastTimer = null;
-  function showToast(msg) {
-    const toast = document.getElementById("toast");
-    toast.textContent = msg;
-    toast.classList.add("show");
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
-  }
-
-  /* =========================================================================
-     AUTHENTICATION & GUARANTEED STUDENT LIST SYNC
-     ========================================================================= */
-  let currentUser = null;
-  let isTeacher = false;
-  let userProfileData = {
-    name: "",
-    email: "",
-    classSection: "Class 12 Commerce",
-    photoData: DEFAULT_AVATAR_SVG
-  };
-
-  function signInWithGoogle() {
-    if (!isFirebaseConfigured) {
-      showToast("Add your Firebase keys in index.html to enable Google Login!");
-      return;
-    }
-    const provider = new firebase.auth.GoogleAuthProvider();
-    auth.signInWithPopup(provider).catch(err => {
-      console.error("Sign-in error:", err);
-      showToast("Sign-in cancelled or blocked. Check popup permissions.");
-    });
-  }
-
-  function signOutUser() {
-    if (!auth) return;
-    auth.signOut().then(() => {
-      showToast("Signed out safely");
-      navigateTo("home");
-    });
-  }
-
-  // Silently syncs user profile to Firestore 'users' collection on every login/load
-  async function syncAuthState(user) {
-    if (!user || !db) return;
-    const email = user.email.toLowerCase();
-    isTeacher = (email === TEACHER_EMAIL.toLowerCase());
-
-    const roleBadge = document.getElementById("roleBadge");
-    roleBadge.textContent = isTeacher ? "Teacher Admin" : "Class 12";
-    roleBadge.classList.add("show");
-
-    const userRef = db.collection("users").doc(email);
-    try {
-      const snap = await userRef.get();
-      if (snap.exists) {
-        const existing = snap.data();
-        userProfileData = {
-          name: existing.name || user.displayName || email.split("@")[0],
-          email: email,
-          classSection: existing.classSection || "Class 12 Commerce",
-          photoData: existing.photoData || user.photoURL || DEFAULT_AVATAR_SVG
-        };
-      } else {
-        userProfileData = {
-          name: user.displayName || email.split("@")[0],
-          email: email,
-          classSection: "Class 12 Commerce",
-          photoData: user.photoURL || DEFAULT_AVATAR_SVG
-        };
-      }
-
-      // Guaranteed write with merge: true so every student appears in Teacher Desk
-      await userRef.set({
-        name: userProfileData.name,
-        email: email,
-        classSection: userProfileData.classSection,
-        photoData: userProfileData.photoData,
-        role: isTeacher ? "teacher" : "student",
-        lastActive: firebase.firestore.FieldValue.serverTimestamp()
-      }, { merge: true });
-
-      renderProfileUI();
-      setupChatAndDeskListeners();
-    } catch (err) {
-      console.error("Profile sync error:", err);
-    }
-  }
-
-  if (isFirebaseConfigured && auth) {
-    auth.onAuthStateChanged(user => {
-      currentUser = user;
-      if (user) {
-        document.getElementById("profileLoggedOut").style.display = "none";
-        document.getElementById("profileLoggedIn").style.display = "block";
-        document.getElementById("chatLoggedOut").style.display = "none";
-        syncAuthState(user);
-      } else {
-        isTeacher = false;
-        document.getElementById("roleBadge").classList.remove("show");
-        document.getElementById("profileLoggedOut").style.display = "block";
-        document.getElementById("profileLoggedIn").style.display = "none";
-        document.getElementById("chatLoggedOut").style.display = "block";
-        document.getElementById("teacherDeskView").style.display = "none";
-        document.getElementById("activeChatBox").style.display = "none";
-      }
-    });
-  }
-
-  /* =========================================================================
-     PROFILE EDITING, CANVAS AVATAR COMPRESSION & STUDENT PROGRESS BADGES
-     ========================================================================= */
-  function renderProfileUI() {
-    document.getElementById("profileAvatarImg").src = userProfileData.photoData || DEFAULT_AVATAR_SVG;
-    document.getElementById("profileDisplayEmail").textContent = userProfileData.email;
-    document.getElementById("profileNameInput").value = userProfileData.name;
-    document.getElementById("profileClassSelect").value = userProfileData.classSection || "Class 12 Commerce";
-
-    if (isTeacher) {
-      document.getElementById("studentClassField").style.display = "none";
-      document.getElementById("studentBadgesCard").style.display = "none";
-    } else {
-      document.getElementById("studentClassField").style.display = "block";
-      document.getElementById("studentBadgesCard").style.display = "block";
-      listenToMyProgressBadges(userProfileData.email);
-    }
-  }
-
-  // Compress uploaded avatar to 120x120 JPEG via <canvas>
-  function handleAvatarUpload(event) {
-    const file = event.target.files[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = function(e) {
-      const img = new Image();
-      img.onload = function() {
-        const canvas = document.createElement("canvas");
-        canvas.width = 120;
-        canvas.height = 120;
-        const ctx = canvas.getContext("2d");
-
-        // Center crop square
-        const minSide = Math.min(img.width, img.height);
-        const sx = (img.width - minSide) / 2;
-        const sy = (img.height - minSide) / 2;
-        ctx.drawImage(img, sx, sy, minSide, minSide, 0, 0, 120, 120);
-
-        const compressedBase64 = canvas.toDataURL("image/jpeg", 0.78);
-        userProfileData.photoData = compressedBase64;
-        document.getElementById("profileAvatarImg").src = compressedBase64;
-        saveUserProfile();
-      };
-      img.src = e.target.result;
-    };
-    reader.readAsDataURL(file);
-  }
-
-  async function saveUserProfile() {
-    if (!currentUser || !db) return;
-    const newName = document.getElementById("profileNameInput").value.trim() || userProfileData.name;
-    const newClass = document.getElementById("profileClassSelect").value;
-    userProfileData.name = newName;
-    userProfileData.classSection = newClass;
-
-    try {
-      await db.collection("users").doc(userProfileData.email).set({
-        name: newName,
-        email: userProfileData.email,
-        classSection: newClass,
-        photoData: userProfileData.photoData,
-        updatedAt: firebase.firestore.FieldValue.serverTimestamp()
-      }, { merge: true });
-      showToast("Profile updated!");
-    } catch (err) {
-      console.error("Save profile error:", err);
-      showToast("Could not save profile right now.");
-    }
-  }
-
-  function listenToMyProgressBadges(email) {
-    if (!db) return;
-    db.collection("student_progress").doc(email).onSnapshot(doc => {
-      const data = doc.exists ? doc.data() : {};
-      const keys = ["classwork", "homework", "preboard", "project"];
-      let doneCount = 0;
-
-      keys.forEach(k => {
-        const isDone = Boolean(data[k]);
-        if (isDone) doneCount++;
-        const card = document.getElementById("badge-" + k);
-        if (card) {
-          card.classList.toggle("done", isDone);
-          card.querySelector(".badge-status-icon").textContent = isDone ? "✓" : "○";
-          card.querySelector(".badge-info-sub").textContent = isDone ? "Verified ✓" : "Pending";
-        }
-      });
-      document.getElementById("badgeScoreText").textContent = `${doneCount} / 4 Completed`;
-    }, err => console.warn("Progress read warning:", err));
-  }
-
-  /* =========================================================================
-     TEACHER-STUDENT DOUBT CHAT & ADMIN DESK (Independent Collection Merging)
-     ========================================================================= */
-  let allUsersMap = {};
-  let allDoubtsList = [];
-  let activeChatStudentEmail = null;
-  let pendingPhotoBase64 = null;
-  let messageIdToDelete = null;
-  let chatThreadUnsubscribe = null;
-
-  function setupChatAndDeskListeners() {
-    if (!db || !currentUser) return;
-
-    if (isTeacher) {
-      document.getElementById("teacherDeskView").style.display = "block";
-      document.getElementById("activeChatBox").style.display = "none";
-      document.getElementById("studentTopicRow").style.display = "none";
-
-      // Listener 1: All Users (Independent error handling)
-      db.collection("users").onSnapshot(snap => {
-        const map = {};
-        snap.forEach(doc => {
-          const d = doc.data();
-          if (d.email && d.email.toLowerCase() !== TEACHER_EMAIL.toLowerCase()) {
-            map[d.email.toLowerCase()] = d;
-          }
-        });
-        allUsersMap = map;
-        renderTeacherStudentDesk();
-      }, err => {
-        console.error("Users listener error:", err);
-      });
-
-      // Listener 2: All Academic Doubts (Independent error handling)
-      db.collection("academic_doubts").onSnapshot(snap => {
-        const list = [];
-        snap.forEach(doc => {
-          list.push({ id: doc.id, ...doc.data() });
-        });
-        allDoubtsList = list;
-        renderTeacherStudentDesk();
-      }, err => {
-        console.error("Doubts listener error:", err);
-      });
-
-    } else {
-      // Student View: Directly opens their private doubt thread with the teacher
-      activeChatStudentEmail = userProfileData.email;
-      document.getElementById("teacherDeskView").style.display = "none";
-      document.getElementById("activeChatBox").style.display = "flex";
-      document.getElementById("teacherBackToDeskBtn").style.display = "none";
-      document.getElementById("chatAuditShortcutBtn").style.display = "none";
-      document.getElementById("studentTopicRow").style.display = "block";
-      document.getElementById("chatPartnerName").textContent = "Lucky Chawlla (Teacher)";
-      document.getElementById("chatPartnerSub").textContent = "Class 12 Business Studies Mentor";
-
-      listenToStudentChatThread(activeChatStudentEmail);
-    }
-  }
-
-  function renderTeacherStudentDesk() {
-    const container = document.getElementById("teacherStudentList");
-    const studentEmails = new Set(Object.keys(allUsersMap));
-    allDoubtsList.forEach(msg => {
-      if (msg.studentEmail) studentEmails.add(msg.studentEmail.toLowerCase());
-    });
-
-    const summaries = Array.from(studentEmails).map(email => {
-      const profile = allUsersMap[email] || {
-        name: email.split("@")[0],
-        email: email,
-        classSection: "Class 12 Commerce",
-        photoData: DEFAULT_AVATAR_SVG
-      };
-
-      const threadMsgs = allDoubtsList
-        .filter(m => (m.studentEmail || "").toLowerCase() === email)
-        .sort((a, b) => getMillis(a.timestamp) - getMillis(b.timestamp));
-
-      const lastMsg = threadMsgs.length > 0 ? threadMsgs[threadMsgs.length - 1] : null;
-      const needsReply = lastMsg ? (lastMsg.senderRole === "student") : false;
-      const lastTime = lastMsg ? getMillis(lastMsg.timestamp) : 0;
-
-      return { email, profile, lastMsg, needsReply, lastTime, totalCount: threadMsgs.length };
-    });
-
-    // Sort: 1) Unanswered (Needs Reply) at very top -> 2) Most recent message next -> 3) 0-message accounts below
-    summaries.sort((a, b) => {
-      if (a.needsReply !== b.needsReply) return a.needsReply ? -1 : 1;
-      if (a.lastTime !== b.lastTime) return b.lastTime - a.lastTime;
-      return (a.profile.name || "").localeCompare(b.profile.name || "");
-    });
-
-    document.getElementById("studentCountPill").textContent = `${summaries.length} Student${summaries.length === 1 ? "" : "s"}`;
-
-    const anyNeedsReply = summaries.some(s => s.needsReply);
-    document.getElementById("chatUnreadDot").classList.toggle("show", anyNeedsReply);
-
-    if (summaries.length === 0) {
-      container.innerHTML = `<div class="empty-state"><p>No students have signed in yet. Share your Netlify link with your class!</p></div>`;
-      return;
-    }
-
-    container.innerHTML = summaries.map(item => {
-      const previewText = item.lastMsg
-        ? (item.lastMsg.text ? item.lastMsg.text : "📷 Attached a photo")
-        : "No doubts sent yet • Account active";
-      const avatar = item.profile.photoData || DEFAULT_AVATAR_SVG;
-
-      return `
-        <div class="student-list-item ${item.needsReply ? 'needs-reply' : ''}">
-          <div class="student-tap-area" onclick="openTeacherChatThread('${item.email}')">
-            <img class="mini-avatar" src="${avatar}" alt="${escapeHtml(item.profile.name)}" />
-            <div class="student-meta">
-              <div class="student-name-row">
-                <span class="student-name">${escapeHtml(item.profile.name)}</span>
-                ${item.needsReply ? '<span class="needs-reply-pill">Needs Reply</span>' : ''}
-              </div>
-              <div class="student-preview">${escapeHtml(previewText)}</div>
-            </div>
-          </div>
-          <button class="audit-btn" onclick="openAuditModal('${item.email}')">Audit ✓</button>
-        </div>
-      `;
-    }).join("");
-  }
-
-  function openTeacherChatThread(studentEmail) {
-    activeChatStudentEmail = studentEmail;
-    const profile = allUsersMap[studentEmail] || { name: studentEmail.split("@")[0], classSection: "Class 12 Commerce" };
-
-    document.getElementById("teacherDeskView").style.display = "none";
-    document.getElementById("activeChatBox").style.display = "flex";
-    document.getElementById("teacherBackToDeskBtn").style.display = "flex";
-    document.getElementById("chatAuditShortcutBtn").style.display = "inline-block";
-    document.getElementById("chatPartnerName").textContent = profile.name;
-    document.getElementById("chatPartnerSub").textContent = `${profile.classSection || "Class 12 Commerce"} • ${studentEmail}`;
-
-    listenToStudentChatThread(studentEmail);
-  }
-
-  function closeTeacherChatThread() {
-    activeChatStudentEmail = null;
-    if (chatThreadUnsubscribe) {
-      chatThreadUnsubscribe();
-      chatThreadUnsubscribe = null;
-    }
-    document.getElementById("activeChatBox").style.display = "none";
-    document.getElementById("teacherDeskView").style.display = "block";
-  }
-
-  function listenToStudentChatThread(studentEmail) {
-    if (chatThreadUnsubscribe) chatThreadUnsubscribe();
-
-    chatThreadUnsubscribe = db.collection("academic_doubts")
-      .where("studentEmail", "==", studentEmail)
-      .onSnapshot(snap => {
-        const msgs = [];
-        snap.forEach(doc => msgs.push({ id: doc.id, ...doc.data() }));
-        msgs.sort((a, b) => getMillis(a.timestamp) - getMillis(b.timestamp));
-
-        // Update unread indicator for student
-        if (!isTeacher && msgs.length > 0) {
-          const last = msgs[msgs.length - 1];
-          document.getElementById("chatUnreadDot").classList.toggle("show", last.senderRole === "teacher");
-        }
-
-        renderChatMessages(msgs);
-      }, err => {
-        console.error("Thread listener error:", err);
-      });
-  }
-
-  function renderChatMessages(msgs) {
-    const listEl = document.getElementById("messagesList");
-    if (msgs.length === 0) {
-      listEl.innerHTML = `
-        <div class="empty-state" style="margin: auto 0;">
-          <div class="empty-state-icon">✍️</div>
-          <p style="font-size: 13px;">No messages yet. Pick a topic below and ask your first Class 12 Business Studies question!</p>
-        </div>
-      `;
-      return;
-    }
-
-    listEl.innerHTML = msgs.map(m => {
-      const isMine = isTeacher ? (m.senderRole === "teacher") : (m.senderRole === "student");
-      const timeLabel = formatEnInTime(m.timestamp);
-      const topicHtml = (m.topic && m.senderRole === "student")
-        ? `<div class="msg-topic-tag">❓ ${escapeHtml(m.topic)}</div>`
-        : "";
-      const photoHtml = m.photoData
-        ? `<img class="msg-photo" src="${m.photoData}" alt="Attached Notebook" onclick="openLightbox('${m.photoData}')" />`
-        : "";
-      const textHtml = m.text ? `<div>${escapeHtml(m.text)}</div>` : "";
-      const delBtnHtml = isMine
-        ? `<button class="msg-del-btn" onclick="askDeleteMessage('${m.id}')" title="Delete">🗑️</button>`
-        : "";
-
-      return `
-        <div class="msg-bubble ${isMine ? 'sent' : 'received'}">
-          ${topicHtml}
-          ${textHtml}
-          ${photoHtml}
-          <div class="msg-footer">
-            <span>${timeLabel}</span>
-            ${delBtnHtml}
-          </div>
-        </div>
-      `;
-    }).join("");
-
-    listEl.scrollTop = listEl.scrollHeight;
-  }
-
-  // Compress chat photo attachment via <canvas> (maxWidth: 640, JPEG 0.72)
-  function handleChatPhotoSelect(event) {
-    const file = event.target.files[0];
-    if (!file) return;
-
-    const reader = new FileReader();
-    reader.onload = function(e) {
-      const img = new Image();
-      img.onload = function() {
-        const maxWidth = 640;
-        let width = img.width;
-        let height = img.height;
-        if (width > maxWidth) {
-          height = Math.round((height * maxWidth) / width);
-          width = maxWidth;
-        }
-        const canvas = document.createElement("canvas");
-        canvas.width = width;
-        canvas.height = height;
-        const ctx = canvas.getContext("2d");
-        ctx.drawImage(img, 0, 0, width, height);
-
-        pendingPhotoBase64 = canvas.toDataURL("image/jpeg", 0.72);
-        document.getElementById("attachmentPreviewBar").classList.add("show");
-      };
-      img.src = e.target.result;
-    };
-    reader.readAsDataURL(file);
-  }
-
-  function clearPendingAttachment() {
-    pendingPhotoBase64 = null;
-    document.getElementById("chatPhotoInput").value = "";
-    document.getElementById("attachmentPreviewBar").classList.remove("show");
-  }
-
-  async function sendChatMessage() {
-    if (!currentUser || !db || !activeChatStudentEmail) return;
-    const input = document.getElementById("chatMessageInput");
-    const text = input.value.trim();
-
-    if (!text && !pendingPhotoBase64) return;
-
-    const topic = isTeacher ? "Teacher Reply" : document.getElementById("doubtTopicSelect").value;
-    const payload = {
-      studentEmail: activeChatStudentEmail,
-      studentName: isTeacher
-        ? ((allUsersMap[activeChatStudentEmail] && allUsersMap[activeChatStudentEmail].name) || activeChatStudentEmail)
-        : userProfileData.name,
-      senderEmail: userProfileData.email,
-      senderRole: isTeacher ? "teacher" : "student",
-      topic: topic,
-      text: text,
-      photoData: pendingPhotoBase64 || null,
-      timestamp: firebase.firestore.FieldValue.serverTimestamp()
+    ];
+
+    // ==================== 2. EDITABLE TIMETABLE DATA ====================
+    const TIMETABLES = {
+      science: [
+        { day: "Monday",    periods: ["Physics", "Chemistry", "Maths / Bio", "English", "CS / IP", "Physics Lab", "Physics Lab"] },
+        { day: "Tuesday",   periods: ["Maths / Bio", "Physics", "English", "Chemistry", "Chemistry Lab", "Chemistry Lab", "PE / Library"] },
+        { day: "Wednesday", periods: ["Chemistry", "Maths / Bio", "Physics", "CS / IP", "English", "Maths / Bio", "Doubt Session"] },
+        { day: "Thursday",  periods: ["Physics", "English", "Chemistry", "Maths / Bio", "CS / Bio Lab", "CS / Bio Lab", "Library"] },
+        { day: "Friday",    periods: ["Maths / Bio", "Chemistry", "Physics", "English", "CS / IP", "Sample Paper", "Sample Paper"] },
+        { day: "Saturday",  periods: ["Weekly Test", "Weekly Test", "Physics", "Chemistry", "Maths / Bio", "Club Activity", "Dismissal"] }
+      ],
+      commerce: [
+        { day: "Monday",    periods: ["Accountancy", "Economics", "Business Studies", "English", "Maths / IP", "Accountancy", "Library"] },
+        { day: "Tuesday",   periods: ["Economics", "Accountancy", "English", "Business Studies", "Maths / IP", "Case Study", "PE / Sports"] },
+        { day: "Wednesday", periods: ["Business Studies", "Economics", "Accountancy", "Maths / IP", "English", "Economics", "Doubt Session"] },
+        { day: "Thursday",  periods: ["Accountancy", "English", "Business Studies", "Economics", "IP Lab / Maths", "Project Work", "Library"] },
+        { day: "Friday",    periods: ["Economics", "Business Studies", "Accountancy", "English", "Maths / IP", "Sample Paper", "Sample Paper"] },
+        { day: "Saturday",  periods: ["Weekly Test", "Weekly Test", "Accountancy", "Economics", "Business Studies", "Club Activity", "Dismissal"] }
+      ]
     };
 
-    input.value = "";
-    clearPendingAttachment();
-
-    try {
-      await db.collection("academic_doubts").add(payload);
-    } catch (err) {
-      console.error("Send message error:", err);
-      showToast("Failed to send message. Check Firestore rules.");
-    }
-  }
-
-  // Custom Delete Confirmation Modal
-  function askDeleteMessage(msgId) {
-    messageIdToDelete = msgId;
-    document.getElementById("deleteModal").classList.add("open");
-  }
-
-  function closeDeleteModal() {
-    messageIdToDelete = null;
-    document.getElementById("deleteModal").classList.remove("open");
-  }
-
-  async function confirmDeleteMessage() {
-    if (!messageIdToDelete || !db) return;
-    const id = messageIdToDelete;
-    closeDeleteModal();
-    try {
-      await db.collection("academic_doubts").doc(id).delete();
-      showToast("Message deleted");
-    } catch (err) {
-      console.error("Delete error:", err);
-      showToast("Could not delete message.");
-    }
-  }
-
-  /* =========================================================================
-     TEACHER STUDENT PROGRESS AUDIT MODAL
-     ========================================================================= */
-  let auditTargetEmail = null;
-  let auditDraftState = { classwork: false, homework: false, preboard: false, project: false };
-
-  async function openAuditModal(studentEmail) {
-    if (!isTeacher || !db || !studentEmail) return;
-    auditTargetEmail = studentEmail;
-    const profile = allUsersMap[studentEmail] || { name: studentEmail };
-
-    document.getElementById("auditModalTitle").textContent = `Audit: ${profile.name}`;
-    document.getElementById("auditModalSub").textContent = `${profile.classSection || "Class 12 Commerce"} • Tap badges to toggle`;
-
-    try {
-      const snap = await db.collection("student_progress").doc(studentEmail).get();
-      const data = snap.exists ? snap.data() : {};
-      auditDraftState = {
-        classwork: Boolean(data.classwork),
-        homework: Boolean(data.homework),
-        preboard: Boolean(data.preboard),
-        project: Boolean(data.project)
-      };
-    } catch (err) {
-      auditDraftState = { classwork: false, homework: false, preboard: false, project: false };
-    }
-
-    refreshAuditModalUI();
-    document.getElementById("auditModal").classList.add("open");
-  }
-
-  function toggleAuditBadge(key) {
-    auditDraftState[key] = !auditDraftState[key];
-    refreshAuditModalUI();
-  }
-
-  function refreshAuditModalUI() {
-    ["classwork", "homework", "preboard", "project"].forEach(k => {
-      const done = auditDraftState[k];
-      const row = document.getElementById("auditToggle-" + k);
-      const label = document.getElementById("auditCheck-" + k);
-      row.classList.toggle("checked", done);
-      label.textContent = done ? "Verified ✓" : "Pending";
-    });
-  }
-
-  function closeAuditModal() {
-    auditTargetEmail = null;
-    document.getElementById("auditModal").classList.remove("open");
-  }
-
-  async function saveAuditProgress() {
-    if (!auditTargetEmail || !db) return;
-    try {
-      await db.collection("student_progress").doc(auditTargetEmail).set({
-        ...auditDraftState,
-        updatedBy: userProfileData.email,
-        updatedAt: firebase.firestore.FieldValue.serverTimestamp()
-      }, { merge: true });
-      showToast("Student progress badges saved!");
-      closeAuditModal();
-    } catch (err) {
-      console.error("Audit save error:", err);
-      showToast("Could not save audit right now.");
-    }
-  }
-
-  /* =========================================================================
-     IN-APP FULLSCREEN LIGHTBOX & FORMATTING UTILITIES
-     ========================================================================= */
-  function openLightbox(src) {
-    document.getElementById("lightboxImage").src = src;
-    document.getElementById("lightboxOverlay").classList.add("open");
-  }
-
-  function closeLightbox() {
-    document.getElementById("lightboxOverlay").classList.remove("open");
-    document.getElementById("lightboxImage").src = "";
-  }
-
-  function getMillis(ts) {
-    if (!ts) return Date.now();
-    if (typeof ts.toMillis === "function") return ts.toMillis();
-    if (ts.seconds) return ts.seconds * 1000;
-    return Date.now();
-  }
-
-  // Date + Time (Hours & Minutes ONLY, no seconds) in en-IN format
-  function formatEnInTime(ts) {
-    const date = new Date(getMillis(ts));
-    return date.toLocaleString("en-IN", {
-      day: "2-digit",
-      month: "short",
-      hour: "2-digit",
-      minute: "2-digit",
-      hour12: true
-    });
-  }
-
-  function escapeHtml(str) {
-    if (!str) return "";
-    return String(str)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
-
-  // Initialize first Spotlight question on load
-  renderSpotlightQuestion();
-</script>
-</body>
-</html>
+    // ==================== 3. BUSINESS STUDIES CH-4: MCQs ====================
+    const CH4_MCQS = [
+      {
+        q: "Which type of plan serves as a general guideline that channels managers' thinking in a particular direction?",
+        options: ["Rule", "Method", "Policy", "Procedure"],
+        answer: 2,
+        explanation: "A Policy is a general response to a particular problem or situation that guides managerial decision-making."
+      },
+      {
+        q: "A company enforces 'No smoking in factory premises' with a fine for violation. Identify the type of plan:",
+        options: ["Policy", "Rule", "Strategy", "
